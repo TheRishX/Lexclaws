@@ -28,8 +28,38 @@
 
 /* Focused UI element styles */
 div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) {
-  padding-left: 32px;
-  padding-top: 0px;
-  margin-top: 10px;
+  margin-left: 0px;
+  margin-top: 70px;
+  padding-top: 20px;
 }
+
+/* Service Card Paragraphs - Line Spacing & Readability Optimization */
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-patent:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-copyright:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-trademark:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-secretarial-services:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-direct-taxes:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-gst:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-traffic-challan:nth-of-type(9) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-registration:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-bookkeeping:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-bareacts:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > section#services:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-Indianpenalcode:nth-of-type(11) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-trademark:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-copyright:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-patent:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-secretarial-services:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-direct-taxes:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-gst:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-traffic-challan:nth-of-type(9) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-registration:nth-of-type(8) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-bookkeeping:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-bareacts:nth-of-type(10) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1),
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > section#services:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div#service-card-Indianpenalcode:nth-of-type(11) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1) {
+  line-height: 1.8 !important;
+  letter-spacing: 0.01em !important;
+  font-weight: 400 !important;
+  color: #826639 !important;
+}
+
 

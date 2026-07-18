@@ -152,7 +152,7 @@ export default function ServiceDetailPage() {
             <p className="text-xs sm:text-sm font-mono font-bold uppercase tracking-wider text-[#826639]">
               {service.tagline}
             </p>
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-sans font-light">
+            <p className="text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed sm:leading-loose font-sans font-normal tracking-wide">
               {service.description}
             </p>
           </div>
@@ -172,7 +172,7 @@ export default function ServiceDetailPage() {
 
               {/* Text Blocks */}
               {sec.type === 'text' && sec.content && (
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans font-light">
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed sm:leading-loose font-sans font-normal tracking-wide">
                   {sec.content as string}
                 </p>
               )}
@@ -181,7 +181,7 @@ export default function ServiceDetailPage() {
               {sec.type === 'list' && Array.isArray(sec.content) && (
                 <ul className="space-y-3 pl-1">
                   {(sec.content as string[]).map((li, lIdx) => (
-                    <li key={lIdx} className="flex gap-3 items-start text-xs sm:text-sm text-slate-650 font-sans font-light">
+                    <li key={lIdx} className="flex gap-3 items-start text-xs sm:text-sm text-slate-650 leading-relaxed sm:leading-loose font-sans font-normal tracking-wide">
                       <CheckCircle className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
                       <span>{li}</span>
                     </li>
@@ -202,7 +202,7 @@ export default function ServiceDetailPage() {
                         <div className="space-y-0.5">
                           <h4 className="font-serif font-bold text-sm sm:text-base text-slate-900">{stepTitle}</h4>
                           {stepText && (
-                            <p className="text-xs sm:text-sm text-slate-500 font-sans font-light leading-relaxed">{stepText}</p>
+                            <p className="text-xs sm:text-sm text-slate-600 font-sans font-normal leading-relaxed sm:leading-loose tracking-wide">{stepText}</p>
                           )}
                         </div>
                       </div>
@@ -231,7 +231,7 @@ export default function ServiceDetailPage() {
                           }`}
                         >
                           {row.map((td, dIdx) => (
-                            <td key={dIdx} className="py-3 px-4 border-t border-slate-150 border-r border-slate-150 last:border-r-0 text-slate-650 font-sans font-light">{td}</td>
+                            <td key={dIdx} className="py-3 px-4 border-t border-slate-150 border-r border-slate-150 last:border-r-0 text-slate-650 leading-relaxed sm:leading-loose font-sans font-normal tracking-wide">{td}</td>
                           ))}
                         </tr>
                       ))}

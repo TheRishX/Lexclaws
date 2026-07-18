@@ -105,7 +105,7 @@ export default function BlogsSection() {
                   <h3 className="font-serif font-bold text-lg text-slate-900 hover:text-[#826639] transition-colors leading-snug">
                     {post.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-slate-500 font-sans font-light leading-relaxed">
+                  <p className="text-xs sm:text-sm text-slate-600 font-sans font-normal leading-relaxed sm:leading-loose tracking-wide">
                     {post.excerpt}
                   </p>
                 </div>
@@ -196,7 +196,7 @@ export default function BlogsSection() {
                 </div>
 
                 {/* Article Body */}
-                <div className="prose max-w-none text-xs sm:text-sm text-slate-700 leading-relaxed font-sans space-y-4 pt-2 font-light">
+                <div className="prose max-w-none text-xs sm:text-sm text-slate-700 leading-relaxed sm:leading-loose font-sans space-y-4 pt-2 font-normal tracking-wide">
                   <p className="font-medium text-slate-800 leading-relaxed uppercase tracking-wide text-[11px] font-mono text-[#826639]">
                     PREPARED BY LEX CLAWS LEGAL POLICY OFFICE • NEW DELHI
                   </p>

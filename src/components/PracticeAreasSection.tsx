@@ -15,6 +15,7 @@ import {
   HelpCircle
 } from 'lucide-react';
 import { PRACTICE_AREAS } from '../data';
+import ContactPopups from './ContactPopups';
 
 // Fast Practice Area Icon Resolver
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -32,6 +33,19 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export default function PracticeAreasSection() {
   const [activeAreaId, setActiveAreaId] = useState<string | null>(null);
+  const [popupState, setPopupState] = useState<{ isOpen: boolean; type: 'call' | 'whatsapp' | null; contextName: string }>({
+    isOpen: false,
+    type: null,
+    contextName: ''
+  });
+
+  const openPopup = (type: 'call' | 'whatsapp', areaName: string) => {
+    setPopupState({
+      isOpen: true,
+      type,
+      contextName: `Practice Area: ${areaName}`
+    });
+  };
 
   return (
     <section id="practice-areas" className="py-20 md:py-28 bg-[#FCFAF6] border-b border-[#b5945b]/10">
@@ -66,8 +80,9 @@ export default function PracticeAreasSection() {
                 transition={{ duration: 0.4, delay: idx * 0.04 }}
                 onMouseEnter={() => setActiveAreaId(area.id)}
                 onMouseLeave={() => setActiveAreaId(null)}
+                onClick={() => openPopup('whatsapp', area.name)}
                 id={`practice-card-${area.id}`}
-                className={`relative p-5 bg-white border rounded-xl cursor-default transition-all duration-300 flex flex-col justify-between min-h-[190px] ${
+                className={`relative p-5 bg-white border rounded-xl cursor-pointer transition-all duration-300 flex flex-col justify-between min-h-[190px] ${
                   isHovered
                     ? 'border-[#b5945b] shadow-md -translate-y-1.5'
                     : 'border-slate-150 shadow-sm'
@@ -87,7 +102,7 @@ export default function PracticeAreasSection() {
                   <h3 className="font-serif font-bold text-base text-slate-900 leading-tight">
                     {area.name}
                   </h3>
-                  <p className="text-xs text-slate-500 leading-relaxed font-sans font-light">
+                  <p className="text-xs text-slate-600 leading-relaxed sm:leading-loose font-sans font-normal tracking-wide">
                     {area.description}
                   </p>
                 </div>
@@ -118,10 +133,11 @@ export default function PracticeAreasSection() {
           </div>
           <button
             onClick={() => {
-              const contactSection = document.getElementById('contact');
-              if (contactSection) {
-                contactSection.scrollIntoView({ behavior: 'smooth' });
-              }
+              setPopupState({
+                isOpen: true,
+                type: 'whatsapp',
+                contextName: 'Practice Areas General Help Desk'
+              });
             }}
             className="w-full md:w-auto cursor-pointer bg-slate-100 hover:bg-[#826639] hover:text-white text-slate-800 text-xs font-semibold uppercase tracking-wider py-3 px-6 rounded transition-colors"
           >
@@ -130,6 +146,14 @@ export default function PracticeAreasSection() {
         </div>
 
       </div>
+
+      {/* Render Dynamic Contact Popups */}
+      <ContactPopups
+        isOpen={popupState.isOpen}
+        type={popupState.type}
+        contextName={popupState.contextName}
+        onClose={() => setPopupState({ isOpen: false, type: null, contextName: '' })}
+      />
     </section>
   );
 }

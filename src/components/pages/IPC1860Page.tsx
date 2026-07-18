@@ -248,7 +248,7 @@ export default function IPC1860Page() {
                 {/* Statutory Definition */}
                 <div className="space-y-2">
                   <h4 className="text-[10px] font-mono font-bold tracking-wider text-slate-400 uppercase">STATUTORY GENERAL DEFINITION</h4>
-                  <p className="text-xs sm:text-sm text-slate-650 leading-relaxed font-serif italic">
+                  <p className="text-xs sm:text-sm text-slate-650 leading-relaxed sm:leading-loose font-serif italic font-normal tracking-wide">
                     "{activeSection.description}"
                   </p>
                 </div>
@@ -259,7 +259,7 @@ export default function IPC1860Page() {
                     <ShieldAlert className="w-3.5 h-3.5 text-[#826639]" />
                     PENAL SENTENCING RANGE
                   </h4>
-                  <p className="text-xs sm:text-sm text-slate-700 font-sans leading-relaxed">
+                  <p className="text-xs sm:text-sm text-slate-700 font-sans leading-relaxed sm:leading-loose tracking-wide">
                     {activeSection.punishment}
                   </p>
                 </div>
@@ -270,7 +270,7 @@ export default function IPC1860Page() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-500" />
                     EXPERT DEFENSE TRIAL OUTLOOK
                   </h4>
-                  <p className="text-xs sm:text-sm text-slate-605 font-sans leading-relaxed font-light">
+                  <p className="text-xs sm:text-sm text-slate-650 font-sans leading-relaxed sm:leading-loose font-normal tracking-wide">
                     {activeSection.strategy}
                   </p>
                 </div>

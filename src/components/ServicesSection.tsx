@@ -150,7 +150,7 @@ export default function ServicesSection() {
                         {service.tagline}
                       </p>
 
-                      <p className="text-xs sm:text-sm text-slate-500 font-sans leading-relaxed font-light line-clamp-3">
+                      <p className="text-xs sm:text-sm text-slate-600 font-sans leading-relaxed sm:leading-loose font-normal tracking-wide line-clamp-3">
                         {service.description}
                       </p>
                     </div>
