@@ -33,17 +33,18 @@ export const SERVICES_DATA: RichService[] = [
   {
     id: 'trademark',
     title: 'Trademark Registration',
-    description: 'Safeguarding brands with global trademark registrations, handling registry objections, initiating cease-and-desist mandates, and corporate copyright compliance.',
+    description: 'A trademark is a unique symbol, logo, word, phrase, or combination that identifies and distinguishes your goods or services from those of others in the marketplace. It grants the owner legal protection and exclusive rights to use the mark, helping to safeguard brand identity and prevent unauthorized use.',
     detailedPoints: [
-      'Legal protection from infringement and misuse',
-      'Exclusive brand identification and goodwill',
-      'Asset creation for licensing/franchising',
-      'Professional TM search and filing'
+      'Legal protection from infringement',
+      'Exclusive rights to use the mark',
+      'Builds brand identity and goodwill',
+      'Asset for licensing/franchising',
+      'Helps in legal remedies u/s 9 & 11'
     ],
     icon: 'Award',
     category: 'cyber-ip',
-    badge: 'Registry',
-    tagline: 'Safeguard your brand identity and secure your unique marketplace assets.',
+    badge: 'Trademark',
+    tagline: 'Safeguard your brand identity and secure exclusive rights.',
     sections: [
       {
         type: 'text',
@@ -54,36 +55,37 @@ export const SERVICES_DATA: RichService[] = [
         type: 'list',
         title: 'Why Register a Trademark?',
         content: [
-          'Legal protection from infringement and unauthorized use.',
-          'Exclusive rights to use the mark under the Trade Marks Act, 1999.',
-          'Builds unique brand identity, customer trust, and goodwill.',
-          'Creates an intellectual property asset that can be licensed, sold, or franchised.',
-          'Provides stronger legal remedies and compensation in case of commercial misuse.'
+          'Legal protection from infringement',
+          'Exclusive rights to use the mark',
+          'Builds brand identity and goodwill',
+          'Asset for licensing/franchising',
+          'Helps in legal remedies in case of misuse'
         ]
       },
       {
         type: 'list',
         title: 'Who Can Apply?',
         content: [
-          'Individuals (sole creators or professionals).',
-          'Startups and small businesses seeking brand protection.',
-          'Partnership Firms, LLPs, and Private Limited Companies.',
-          'Trusts, Societies, and NGOs.'
+          'Individual',
+          'Startup / Small business',
+          'Partnership Firm',
+          'LLP / Company',
+          'Trust / Society'
         ]
       },
       {
         type: 'table',
         title: 'Types of Trademarks You Can Register',
         tableData: {
-          headers: ['Type', 'Description / Example'],
+          headers: ['Type', 'Example'],
           rows: [
-            ['Word Mark', 'TATA, AMUL, PEPSI (Plain text brand names)'],
-            ['Logo & Device Mark', 'Apple logo, Nike swoosh (Visual graphic elements)'],
-            ['Slogan / Tagline', 'Just Do It™, Taste the Thunder™ (Brand mottos)'],
-            ['Sound Mark', 'ICICI jingle, Nokia tune (Distinct audio cues)'],
-            ['Color Combination', 'Cadbury Purple (Unique brand color profiles)'],
-            ['Shape Mark', 'Coca-Cola bottle (Distinctive product packaging shapes)'],
-            ['Collective / Certification Mark', 'ISI, AGMARK (Assurance of quality and standards)']
+            ['Word Mark', 'TATA, AMUL, PEPSI'],
+            ['Logo & Device Mark', 'Apple logo, Nike swoosh'],
+            ['Slogan / Tagline', 'Just Do It™, Taste the Thunder™'],
+            ['Sound Mark', 'ICICI jingle, Nokia tune'],
+            ['Color Combination', 'Cadbury Purple'],
+            ['Shape Mark', 'Coca-Cola bottle'],
+            ['Collective / Certification Mark', 'ISI, AGMARK']
           ]
         }
       },
@@ -91,123 +93,215 @@ export const SERVICES_DATA: RichService[] = [
         type: 'steps',
         title: 'Trademark Registration Process in India',
         content: [
-          'Trademark Search (Optional but Recommended) — Run deep searches on the official IP India public portal to ensure the brand mark is unique and available.',
-          'Filing the Trademark Application — Form TM-A filed online or physically with the Registry. Government fees: ₹4,500 for individuals/startups and ₹9,000 for standard corporate applicants.',
-          'Allotment of Application Number — Generates instantly on filing, allowing live tracking on the IP India portal.',
-          'Vienna Codification — Appended to logo and device marks to categorize graphic content based on international standards.',
-          'Examination Report (Within 3-6 Months) — Evaluated by the Trademark Examiner, who may issue objections under Section 9 (Descriptive/Non-distinctive) or Section 11 (Similar/Identical to existing marks).',
-          'Objections Reply Filing — Submitted within 30 days of report receipt with legal grounds and proof of trademark usage.',
-          'Trademark Hearing — Conducted in person or via video conferencing with the registrar to defend the application if objections persist.',
-          'Publication in Trademark Journal — Published for 4 months to invite public opposition.',
-          'Opposition Defense — Defend third-party oppositions by submitting counterstatements and evidence within specified statutory timelines.',
-          'Registration & Certificate — If no opposition is filed or if decided in your favor, the trademark is officially registered. Valid for 10 years, renewable indefinitely.'
+          '1. Trademark Search (Optional but Recommended) — Search on the IP India Trademark Public Search to ensure the mark is unique.',
+          '2. Filing the Trademark Application — Form TM-A filed online or offline with Trademark Registry. Fee is ₹4,500 (individual/startup/small enterprise) or ₹9,000 (others).',
+          '3. Allotment of Application Number — Instantly generated upon filing; can be tracked via IP India portal.',
+          '4. Vienna Codification — Applicable to logo/device marks. Categorizes marks based on international classification.',
+          '5. Examination Report (Within 3–6 Months) — Issued by Trademark Examiner. May raise objections under Section 9 or 11.'
         ]
       },
       {
         type: 'table',
-        title: 'Common Trademark Objections',
+        title: 'Trademark Objections',
         tableData: {
-          headers: ['Section Code', 'Meaning / Grounds of Objection'],
+          headers: ['Section', 'Meaning'],
           rows: [
-            ['Section 9(1)(a)', 'Lack of distinctiveness; too generic or general'],
-            ['Section 9(1)(b)', 'Descriptive terms describing quality, quantity, or geographic origin'],
-            ['Section 11', 'Similar or identical to an existing prior trademark application or registration'],
-            ['Section 18(1)', 'Incorrect applicant details, faulty classification, or ownership disputes']
+            ['Section 9(1)(a)', 'Lack of distinctiveness'],
+            ['Section 9(1)(b)', 'Descriptive or common terms'],
+            ['Section 11', 'Similar/Identical to existing trademark'],
+            ['Section 18(1)', 'Incorrect applicant details, classification']
           ]
         }
+      },
+      {
+        type: 'text',
+        title: 'Reply to Examination Report & Hearing',
+        content: 'Reply to Examination Report must be filed within 1 month, containing legal grounds, proof of usage, and supporting documents. If objection is not resolved, a hearing is conducted by a Trademark Officer (in person or via video conferencing).'
+      },
+      {
+        type: 'list',
+        title: 'Publication & Opposition Process',
+        content: [
+          'Publication in Trademark Journal — If accepted, the mark is advertised in the Trademark Journal for 4 months to allow opposition by third parties.',
+          'Opposition by Third Parties — Can be filed within 4 months of journal publication on grounds of similarity, likelihood to deceive, or bad faith. Process: Notice of Opposition → Counterstatement → Evidence → Hearing → Decision.'
+        ]
+      },
+      {
+        type: 'text',
+        title: 'Registration, Certificate & Renewal',
+        content: 'If no opposition is filed or decided in favor of the applicant, the trademark is registered and a certificate is issued. Valid for 10 years, renewable indefinitely. Can be renewed 6 months before expiry using Form TM-R (fee of ₹9,000 online per class).'
+      },
+      {
+        type: 'list',
+        title: 'Important Documents Required',
+        content: [
+          'For Individuals / Startups: Identity proof, Address proof, Logo (if any), Signed Form TM-48',
+          'For Companies / LLPs: Incorporation Certificate, PAN Card, Logo (if any), Authorization letter, Form TM-48'
+        ]
+      },
+      {
+        type: 'table',
+        title: 'Timeline for Complete Registration',
+        tableData: {
+          headers: ['Step', 'Time Taken'],
+          rows: [
+            ['Filing to Examination', '1–2 months'],
+            ['Reply to Objection', '1 month'],
+            ['Hearing', '2–6 months'],
+            ['Journal Publication', '4 months'],
+            ['Final Registration', '6–12 months']
+          ]
+        }
+      },
+      {
+        type: 'list',
+        title: 'Tips to Avoid Trademark Issues & FAQs',
+        content: [
+          'Always perform a thorough trademark search and avoid generic/descriptive names.',
+          'Select the correct class based on NICE Classification.',
+          'Can I use ™ before registration? — Yes, as soon as the application is filed.',
+          'When can I use ®? — Only after registration is granted.',
+          'Is trademark valid outside India? — No, requires separate filing or Madrid Protocol application.',
+          'What happens if opposed? — Defend it through the opposition process.'
+        ]
       }
     ]
   },
   {
     id: 'copyright',
-    title: 'Copyright Registration',
-    description: 'Protect original literary, artistic, dramatic, musical, cinematographic, or software works. Secure copyright certificates with robust post-filing tracking.',
+    title: 'Copyright',
+    description: 'Copyright is a legal right granted to the creator of original works (literary, artistic, musical, dramatic, cinematographic, software, etc.) to control the use of their creations. It protects original expression and not ideas, procedures, methods, or concepts.',
     detailedPoints: [
       'Legal evidence of creative ownership',
-      'Basis for royalty and content licensing',
-      'Strong legal protection against piracy',
-      'International recognition under Berne Convention'
+      'Enforcement & protection against piracy',
+      'Basis for royalty or licensing agreements',
+      'Useful for international protection'
     ],
     icon: 'FileCode',
     category: 'cyber-ip',
-    badge: 'IP Protection',
-    tagline: 'Legal protection for original creative works of literature, art, software, and performance.',
+    badge: 'Copyright',
+    tagline: 'Protect your original creative expressions and software codes.',
     sections: [
       {
         type: 'text',
         title: 'What is Copyright?',
-        content: 'Copyright is a bundle of legal rights granted to the creator of original works (literary, artistic, musical, dramatic, cinematographic, software, etc.) to control the use of their creations. It protects the original expression of an idea, not the idea, procedure, or method itself.'
+        content: 'Copyright is a legal right granted to the creator of original works (literary, artistic, musical, dramatic, cinematographic, software, etc.) to control the use of their creations. It protects original expression and not ideas, procedures, methods, or concepts.'
       },
       {
         type: 'list',
         title: 'Works Protected Under Copyright',
         content: [
-          'Literary works (books, articles, manuals, computer software, and source code).',
-          'Musical works (musical compositions, scores, and accompanying lyrics).',
-          'Dramatic works (theatrical scripts, plays, choreographic notations).',
-          'Artistic works (paintings, drawings, photographs, graphic designs, architectural plans).',
-          'Cinematograph films (movies, video clips, animation clips).',
-          'Sound recordings (audio files, podcasts, musical tracks).'
+          'Literary works (books, articles, software/code)',
+          'Musical works (composition, lyrics)',
+          'Dramatic works (scripts, plays)',
+          'Artistic works (paintings, drawings, photos, designs)',
+          'Cinematograph films (movies, videos)',
+          'Sound recordings (audio files, music)',
+          'Computer software and databases'
+        ]
+      },
+      {
+        type: 'list',
+        title: 'Why Register a Copyright?',
+        content: [
+          'Legal evidence of ownership',
+          'Helps in enforcement & protection',
+          'Basis for royalty or licensing',
+          'Crucial for legal disputes or infringement',
+          'Useful for international protection (via Berne Convention)'
+        ]
+      },
+      {
+        type: 'list',
+        title: 'Who Can Apply for Copyright Registration?',
+        content: [
+          'Author or creator of the work',
+          'Owner or assignee of the copyright',
+          'Legal heir or representative'
         ]
       },
       {
         type: 'steps',
         title: 'Copyright Registration Process in India',
         content: [
-          'Create Your Original Work — Prepare the final draft, manuscript, artwork, or software code.',
-          'Prepare Documents — Assemble Form XIV, Statement of Particulars, copies of work, NOC from collaborators, and Power of Attorney.',
-          'File Online Application — File the statutory request via the official copyright portal.',
-          'Diary Number Issuance & 30-Day Wait — Mandatory wait period for objections from the general public.',
-          'Handling Objections — File replies and legal justifications if third-party objections are raised.',
-          'Examination — Reviewed by the Copyright Examiner to confirm uniqueness and compliance.',
-          'Registration & Certificate — Issued upon successful evaluation, conferring absolute creative rights.'
+          '1. Create Your Work — Keep original drafts and proof of creation.',
+          '2. Prepare Documents — Form XIV, Statement of Particulars, 2 Copies of Work, NOC, Power of Attorney, Software source & object code.',
+          '3. File the Application — File online; receive Diary Number & wait 30 days.',
+          '4. Handle Objections — Respond if public or examiner raises objections.',
+          '5. Examination — Reviewed by Copyright Examiner.',
+          '6. Registration & Certificate — Official certificate issued on approval.'
         ]
       },
       {
         type: 'table',
-        title: 'Copyright Government Fees Structure (2025)',
+        title: 'Government Fees (2025)',
         tableData: {
-          headers: ['Work Type', 'Government Fee'],
+          headers: ['Work Type', 'Fee'],
           rows: [
             ['Literary, Artistic, Software', '₹500'],
             ['Cinematographic films', '₹5,000'],
             ['Sound recordings', '₹2,000'],
             ['Work published by a company', '₹2,000'],
-            ['Dramatic / Musical work', '₹2,000']
+            ['Dramatic/Musical work', '₹2,000']
           ]
         }
       },
       {
+        type: 'text',
+        title: 'Time Required & Validity Duration',
+        content: 'Registration takes a minimum of 2–3 months (6–12 months if objections are raised). Duration: Lifetime of the creator + 60 years for literary, musical, and artistic works; 60 years from publication for cinematographic films and sound recordings.'
+      },
+      {
         type: 'list',
-        title: 'Important Structural Rules',
+        title: 'Important Notes & Tips',
         content: [
-          'Copyright does not protect short titles, slogans, or logos (apply for trademark instead).',
-          'Registration is optional but serves as prima facie legal evidence in a court of law.',
-          'Provides automatic international protection across member nations of the Berne Convention.',
-          'Duration: Lifetime of the author + 60 years for literary, musical, and artistic works; 60 years from publication for cinematographic films and sound recordings.'
+          'Copyright does not protect titles, slogans, or logos (apply for trademark instead).',
+          'Registration is optional but recommended as legal evidence.',
+          'International protection via Berne Convention.',
+          'Tips: Retain proof of creation, check for plagiarism before applying, and register each version if significantly updated.'
+        ]
+      },
+      {
+        type: 'list',
+        title: 'Legal Remedies for Infringement',
+        content: [
+          'Send cease & desist notice',
+          'File civil suit (damages, injunction)',
+          'File criminal complaint'
         ]
       }
     ]
   },
   {
     id: 'patent',
-    title: 'Patent Registration',
-    description: 'Secure exclusive 20-year monopolies for novel inventions. Manage provisional drafting, complete specifications, and First Examination replies.',
+    title: 'Patent',
+    description: 'A Patent is a statutory right granted by the Government of India to the inventor/applicant for an invention that is new, inventive, and industrially applicable. It allows the inventor to exclude others from using, making, selling, or importing the invention for 20 years from the filing date.',
     detailedPoints: [
-      'Exclusive commercial monopoly for 20 years',
-      'Enhances startup valuation and capital funding',
-      'Strategic licensing and annual royalty streams',
-      'Robust global protection routes via PCT'
+      'Exclusive monopoly rights for 20 years',
+      'Enables licensing and royalty income',
+      'Boosts startup valuation and investor trust',
+      'Legal enforcement against infringement'
     ],
     icon: 'Cpu',
     category: 'cyber-ip',
-    badge: 'Patent Office',
-    tagline: 'Secure statutory patent rights for novel, inventive, and industrially applicable inventions.',
+    badge: 'Patent',
+    tagline: 'Secure exclusive 20-year rights for your novel inventions.',
     sections: [
       {
         type: 'text',
         title: 'What is a Patent?',
-        content: 'A Patent is a statutory right granted by the Government of India to the inventor for an invention that is new, inventive, and industrially applicable. It allows the inventor to exclude others from using, making, selling, or importing the invention for a duration of 20 years from the filing date.'
+        content: 'A Patent is a statutory right granted by the Government of India to the inventor/applicant for an invention that is new, inventive, and industrially applicable. It allows the inventor to exclude others from using, making, selling, or importing the invention for 20 years from the filing date.'
+      },
+      {
+        type: 'list',
+        title: 'Who Can Apply?',
+        content: [
+          'Individual inventors',
+          'Startups / Small entities',
+          'Companies / Institutions',
+          'Legal heirs or representatives of deceased inventors',
+          'Assignees (employers/organizations)'
+        ]
       },
       {
         type: 'table',
@@ -215,10 +309,10 @@ export const SERVICES_DATA: RichService[] = [
         tableData: {
           headers: ['Requirement', 'Description'],
           rows: [
-            ['Novelty', 'The invention must be entirely new and not disclosed in any prior art globally.'],
-            ['Inventive Step', 'Must involve a technical advance that is not obvious to a person skilled in the art.'],
-            ['Industrial Use', 'The invention must be capable of being produced or used in any industry.'],
-            ['Patentable Subject', 'Should not fall under the non-patentable categories of Section 3 or 4 of the Patents Act.']
+            ['Novelty', 'Not disclosed in prior art globally'],
+            ['Inventive Step', 'Not obvious to a skilled person'],
+            ['Industrial Use', 'Capable of being made/used in industry'],
+            ['Patentable Subject', 'Should not fall under Section 3 or 4 of the Act']
           ]
         }
       },
@@ -228,112 +322,189 @@ export const SERVICES_DATA: RichService[] = [
         tableData: {
           headers: ['Clause', 'Non-Patentable Subject'],
           rows: [
-            ['Section 3(a)', 'Frivolous inventions or anything contrary to public order, morality, or health.'],
-            ['Section 3(c)', 'Discoveries of scientific principles, abstract theories, or laws of nature.'],
-            ['Section 3(d)', 'New forms or uses of known substances without enhancement of therapeutic efficacy.'],
-            ['Section 3(i)', 'Methods of surgery, treatment, or diagnosis of humans or animals.'],
-            ['Section 3(k)', 'Mathematical methods, business models, algorithms, and computer programs per se.'],
-            ['Section 3(p)', 'Traditional knowledge or aggregation of known properties.'],
-            ['Section 4', 'Inventions relating to atomic energy (strictly barred from patent rights).']
+            ['Section 3(a)', 'Frivolous or contrary to public order'],
+            ['Section 3(c)', 'Discoveries of scientific principles'],
+            ['Section 3(d)', 'New use/form of known substance without enhancement'],
+            ['Section 3(i)', 'Methods of treatment (humans/animals)'],
+            ['Section 3(k)', 'Algorithms & computer programs per se'],
+            ['Section 3(p)', 'Traditional knowledge'],
+            ['Section 4', 'Atomic energy-related inventions']
           ]
         }
       },
       {
-        type: 'steps',
-        title: 'Patent Registration Process in India',
+        type: 'table',
+        title: 'Types of Patent Applications',
+        tableData: {
+          headers: ['Type', 'Use Case'],
+          rows: [
+            ['Provisional', 'Early-stage filing to secure priority date'],
+            ['Complete', 'Final specification (must follow provisional within 12 months)'],
+            ['Ordinary', 'Filed directly in India without claiming priority'],
+            ['PCT National Phase', 'Entry in India via international PCT route'],
+            ['Divisional', 'If original application has more than one invention'],
+            ['Patent of Addition', 'For modifications/improvements to an existing patent']
+          ]
+        }
+      },
+      {
+        type: 'list',
+        title: 'Documents Required',
         content: [
-          'Patent Search — Conduct a worldwide novelty search (using IP India, WIPO, Google Patents) to check prior art.',
-          'Draft Specification — Draft provisional specification (to secure priority date) or complete specification with precise claims.',
-          'File Application — Submit Form 1, Form 2, Form 3, and Form 5 online via the official patent portal.',
-          'Publication — Automatic publication after 18 months, or early publication within 1 month using Form 9.',
-          'Request for Examination (RFE) — File Form 18 within 48 months of priority. Startups/women can file Form 18A for expedited reviews.',
-          'First Examination Report (FER) — Issued by the Controller outlining statutory objections and omissions.',
-          'Response to FER — Respond in writing within 6 months, explaining claims and amending specifications if needed.',
-          'Hearing — Attend virtual or in-person hearings with the Patent Controller if objections remain.',
-          'Grant of Patent — Issued if all criteria are satisfied. Published in the official Patent Journal.'
+          'Form 1 – Patent application',
+          'Form 2 – Provisional/Complete specification',
+          'Form 3 – Statement of foreign filings',
+          'Form 5 – Declaration of Inventorship',
+          'Form 9 – Early Publication request (optional)',
+          'Form 18/18A – Request for Examination / Expedited',
+          'Form 26 – Power of Attorney (if via agent)',
+          'Drawings/Diagrams, Priority documents, and Fee Receipt'
+        ]
+      },
+      {
+        type: 'steps',
+        title: 'Step-by-Step Patent Registration Process',
+        content: [
+          '1. Patent Search — Conduct a novelty check (IP India, WIPO, Google Patents).',
+          '2. Draft Specification — Draft provisional or complete with claims, abstract, and diagrams.',
+          '3. File Application — File online via ipindia.gov.in or physically.',
+          '4. Publication — Automatically after 18 months or early via Form 9.',
+          '5. Request for Examination — File Form 18 within 48 months (Form 18A for expedited).',
+          '6. Examination by Controller — Examiner issues First Examination Report (FER).',
+          '7. Reply to FER — Respond within 6 months (extendable by 3 months).',
+          '8. Hearing (if required) — Attend hearing and make representations.',
+          '9. Grant of Patent — Certificate issued and published in Journal.',
+          '10. Post-Grant Compliance — Annual renewal from 3rd year, file Form 27 annually.'
         ]
       },
       {
         type: 'table',
-        title: 'Patent Government Fees Structure',
+        title: 'Opposition & Timelines',
         tableData: {
-          headers: ['Entity Type', 'Filing Fee', 'Examination Fee', 'Annual Renewal'],
+          headers: ['Stage / Type', 'Timeframe / Detail'],
           rows: [
-            ['Individual / Startup', '₹1,600', '₹4,000', '₹800 - ₹2,400/year'],
-            ['Small Entity', '₹4,000', '₹10,000', '₹2,000 - ₹6,000/year'],
-            ['Large Corporate Entity', '₹8,000', '₹20,000', '₹4,000 - ₹12,000/year']
+            ['Pre-grant Opposition', 'After publication, before grant (by any third party)'],
+            ['Post-grant Opposition', 'Within 12 months after grant (by any interested party)'],
+            ['Publication', '18 months from filing'],
+            ['RFE Deadline (Form 18)', 'Within 48 months'],
+            ['FER Response', '6 months (extendable by 3)']
           ]
         }
+      },
+      {
+        type: 'table',
+        title: 'Patent Fees (As per 2021 Amendment)',
+        tableData: {
+          headers: ['Entity Type', 'Filing Fee', 'Examination Fee', 'Renewal Fee (Annual)'],
+          rows: [
+            ['Individual/Startup', '₹1,600', '₹4,000', '₹800–₹2,400/year'],
+            ['Small Entity', '₹4,000', '₹10,000', '₹2,000–₹6,000/year'],
+            ['Large Entity', '₹8,000', '₹20,000', '₹4,000–₹12,000/year']
+          ]
+        }
+      },
+      {
+        type: 'list',
+        title: 'International Filing Options & Common Mistakes',
+        content: [
+          'PCT (Patent Cooperation Treaty) — Centralized filing; gives 30–31 months to enter countries.',
+          'Paris Convention — File in member countries within 12 months of Indian application.',
+          'Mistakes to Avoid: Missing Form 18 deadline, vague specification, failing to file Form 27, not responding to FER on time, over-disclosing before filing.'
+        ]
       }
     ]
   },
   {
     id: 'secretarial-services',
     title: 'Secretarial Services',
-    description: 'Ensure full compliance with the Companies Act, 2013. Manage company incorporation, statutory registers, and event-based ROC filings.',
+    description: 'Secretarial services refer to professional support services provided to companies for handling legal, statutory, and regulatory compliances — especially under the Companies Act, 2013.',
     detailedPoints: [
-      'Hassle-free Private Limited & LLP incorporation',
-      'Timely drafting of Board minutes and Agendas',
-      'Seamless annual filing of AOC-4 and MGT-7',
-      'Change in Directors, Office Address, or Share Capital'
+      'Company Incorporation & Setup',
+      'Board & General Meeting Services',
+      'ROC Compliance Services',
+      'Corporate Restructuring & LLP'
     ],
     icon: 'FileText',
     category: 'corporate',
-    badge: 'ROC Compliance',
-    tagline: 'Expert corporate secretarial assistance and regulatory filings under the Companies Act, 2013.',
+    badge: 'Secretarial',
+    tagline: 'Ensure complete legal, statutory, and regulatory compliances.',
     sections: [
       {
         type: 'text',
         title: 'What Are Secretarial Services?',
-        content: 'Secretarial services refer to professional support services provided to companies for handling legal, statutory, and regulatory compliances — especially under the Companies Act, 2013. These are delivered by Practicing Company Secretaries (PCS) and expert compliance professionals to ensure the business operates without regulatory friction.'
+        content: 'Secretarial services refer to professional support services provided to companies for handling legal, statutory, and regulatory compliances — especially under the Companies Act, 2013. These are often delivered by Company Secretaries (CS) or secretarial firms.'
       },
       {
         type: 'table',
         title: 'Scope of Secretarial Services',
         tableData: {
-          headers: ['Area of Service', 'Activities Included'],
+          headers: ['Area', 'Services Included'],
           rows: [
-            ['Company Law Compliance', 'ROC filings, organizing AGM/EGM, drafting Board resolutions & minutes'],
-            ['Regulatory Approvals', 'Name changes, registered office shifting, director appointments & removals'],
-            ['Statutory Registers', 'Maintenance of Register of Members, Directors, Share Transfers, and Charges'],
-            ['Annual Filings', 'Filing of AOC-4, MGT-7, MGT-8, and other mandatory financial forms'],
-            ['Event-Based Filings', 'Allotment of shares, share transfers, corporate restructuring, and buybacks'],
-            ['Advisory Services', 'Professional guidance on Companies Act, FEMA, SEBI, and LLP laws'],
-            ['XBRL Filings', 'Formatting and filing financial statements in standardized XBRL layouts']
+            ['Company Law Compliance', 'ROC filings, AGM/EGM, Board meetings, minutes'],
+            ['Regulatory Approvals', 'Name approval, change of registered office, director changes'],
+            ['Statutory Registers', 'Maintenance of registers like Register of Members, Directors'],
+            ['Annual Filings', 'AOC-4, MGT-7, MGT-8, and other mandatory forms'],
+            ['Event-Based Filings', 'Allotment, transfer, buyback of shares, etc.'],
+            ['Corporate Governance', 'Ensuring legal & ethical business practices'],
+            ['Advisory Services', 'Guidance on Companies Act, FEMA, SEBI, and LLP laws'],
+            ['XBRL Filings', 'Filing financial statements in XBRL format'],
+            ['Due Diligence Reports', 'Secretarial due diligence and audit'],
+            ['Compliance Calendar', 'Providing timely updates/reminders on due dates']
           ]
         }
       },
       {
+        type: 'list',
+        title: 'Major Secretarial Services Provided',
+        content: [
+          '1. Company Incorporation & Setup (Drafting MOA/AOA, SPICe+ form, DSC/DIN, PAN/TAN/GST/PF/ESI).',
+          '2. Board & General Meeting Services (Drafting notices, agendas, minutes, complying with SS-1 & SS-2).',
+          '3. ROC Compliance Services (MGT-7, AOC-4, DIR-3 KYC, MGT-14).',
+          '4. Corporate Restructuring (Merger, share transfer, private placement, rights/bonus issue).',
+          '5. LLP Secretarial Services (LLP formation, LLP Agreement changes, Form 11 & Form 8).',
+          '6. SEBI & Listing Compliances (LODR compliance, quarterly reports).',
+          '7. Other Support Services (RBI/FEMA compliance, MSME registration, labour law filings).'
+        ]
+      },
+      {
         type: 'table',
-        title: 'Mandatory Annual Compliance Calendar (Pvt Ltd)',
+        title: 'Annual Compliance Calendar (Pvt Ltd Company)',
         tableData: {
-          headers: ['Due Date', 'Compliance Activity', 'Required Form'],
+          headers: ['Due Date', 'Compliance', 'Form'],
           rows: [
-            ['30 April', 'Commencement of Business declaration', 'INC-20A'],
-            ['30 June', 'MSME Half-yearly return', 'MSME-1'],
-            ['30 September', 'Director KYC Verification', 'DIR-3 KYC'],
-            ['30 October', 'Filing of Audited Financials', 'AOC-4'],
-            ['30 November', 'Filing of Corporate Annual Return', 'MGT-7'],
-            ['31 December', 'MSME Half-yearly return', 'MSME-1']
+            ['30 April', 'Commencement of business (if applicable)', 'INC-20A'],
+            ['30 June', 'MSME Return (Half-yearly)', 'MSME-1'],
+            ['30 September', 'DIR-3 KYC for Directors', 'DIR-3'],
+            ['30 October', 'Filing of Financials', 'AOC-4'],
+            ['30 November', 'Annual Return', 'MGT-7'],
+            ['31 December', 'MSME Return (Half-yearly)', 'MSME-1']
           ]
         }
+      },
+      {
+        type: 'list',
+        title: 'Required Documents & Who Needs CS Services',
+        content: [
+          'Documents Required: COI, PAN of Company, MOA & AOA, Board Resolutions, Shareholder/Director details, DSC of Directors, Bank statements.',
+          'Who Needs Services: Private & Public Limited Companies, Section 8 Companies, LLPs, Startups, NGOs.'
+        ]
       }
     ]
   },
   {
     id: 'direct-taxes',
     title: 'Direct Tax Services',
-    description: 'Expert planning and filing of Income Tax, Corporate Tax, and capital gains. Resolve scrutiny notices and execute TDS compliances.',
+    description: 'Direct taxes are paid directly to the government by individuals, firms, or organizations on whom it is imposed. We handle Income Tax, Corporate Tax, Capital Gains Tax, TDS compliance, and audits.',
     detailedPoints: [
-      'Accurate filing of ITR 1 to ITR 7',
-      'Corporate Tax filing, MAT, and DTAA advice',
-      'Timely quarterly TDS calculation and returns',
-      'Handling Income Tax appeals and scrutiny notices'
+      'Income Tax Return (ITR) Filing',
+      'Tax Audit Services & TDS Compliance',
+      'Tax Planning & Advisory',
+      'Representation before Authorities'
     ],
     icon: 'Coins',
     category: 'corporate',
-    badge: 'Taxation',
-    tagline: 'Minimize tax burden legally and manage all Direct Tax compliances with expert advice.',
+    badge: 'Direct Tax',
+    tagline: 'Expert filing, compliance, and strategic tax planning.',
     sections: [
       {
         type: 'text',
@@ -341,29 +512,61 @@ export const SERVICES_DATA: RichService[] = [
         content: 'Direct taxes are those that are directly paid to the government by individuals, firms, or organizations on whom it is imposed. It cannot be shifted to others. The most common types are Income Tax, Corporate Tax, and Capital Gains Tax.'
       },
       {
-        type: 'table',
+        type: 'list',
         title: 'Types of Direct Taxes in India',
+        content: [
+          '1. Income Tax — Paid by individuals, HUFs, AOPs, BOIs, etc. based on annual income slabs.',
+          '2. Corporate Tax — Paid by companies on net profit (domestic: 22%/25%, foreign: 40%).',
+          '3. Minimum Alternate Tax (MAT) — Ensures zero-tax companies pay 15% on book profit.',
+          '4. Capital Gains Tax — On profits from sale of land, shares, gold, etc. (Short & Long-term).',
+          '5. Securities Transaction Tax (STT) — Tax on trading in registered securities.'
+        ]
+      },
+      {
+        type: 'table',
+        title: 'Scope of Direct Tax Services',
         tableData: {
-          headers: ['Tax Category', 'Application & Rates'],
+          headers: ['Service', 'Description'],
           rows: [
-            ['Income Tax', 'Paid by individuals, HUFs, and partnership firms based on slab-based structures.'],
-            ['Corporate Tax', 'Paid by domestic/foreign companies on net profits (22% or 25% for domestic plus surcharge).'],
-            ['Minimum Alternate Tax (MAT)', 'Ensures companies with zero taxable income still pay a minimum tax (15% on book profits).'],
-            ['Capital Gains Tax', 'Imposed on profits from sale of assets like property, shares, or gold (Short & Long-term rates).'],
-            ['Securities Transaction Tax (STT)', 'Imposed on commercial trades of shares and derivatives on registered exchanges.']
+            ['PAN & TAN Registration', 'Required for filing tax returns and TDS compliances'],
+            ['Income Tax Return (ITR) Filing', 'Filing of ITRs for individuals, firms, LLPs, companies'],
+            ['Tax Audit Services', 'For businesses with turnover above prescribed limits (under Sec 44AB)'],
+            ['Advance & Self-Assessment Tax', 'Calculation and payment support'],
+            ['TDS Compliance', 'TDS deduction, return filing (Form 24Q, 26Q), issuance of Form 16/16A'],
+            ['Tax Planning & Advisory', 'Legal ways to minimize tax burden and optimize tax efficiency'],
+            ['Representation Services', 'Before Income Tax Authorities for scrutiny, reassessment, appeal'],
+            ['Handling Notices', 'Responding to 143(1), 142(1), 148 notices, etc.'],
+            ['Form 15CA/CB Filing', 'For remittances outside India'],
+            ['Capital Gains & Rectification', 'Calculation of assets profits, filing rectification u/s 154']
           ]
         }
       },
       {
         type: 'table',
-        title: 'Penalties for Direct Tax Non-Compliance',
+        title: 'Important Forms & Due Dates',
         tableData: {
-          headers: ['Default / Delay', 'Statutory Penalty / Consequence'],
+          headers: ['Compliance / Form', 'Due Date / Purpose'],
           rows: [
-            ['Late ITR Filing', '₹1,000 to ₹5,000 under Section 234F depending on income limits'],
-            ['TDS Return Delay', '₹200 per day of delay under Section 234E'],
-            ['Underreporting of Income', '50% to 200% of the tax due as assessed by the officer'],
-            ['Non-payment of Advance Tax', 'Interest @ 1% per month under Sections 234B and 234C']
+            ['ITR Filing (Individuals)', '31st July of Assessment Year'],
+            ['ITR Filing (Audit Cases)', '31st October of Assessment Year'],
+            ['TDS Payment', '7th of next month'],
+            ['TDS Return Filing', 'Quarterly (31st July, 31st Oct, 31st Jan, 31st May)'],
+            ['Advance Tax Installments', '15th June, 15th Sept, 15th Dec, 15th March'],
+            ['Form 16 / 16A', 'TDS certificates from employers/deductors'],
+            ['Form 3CD', 'Tax audit report']
+          ]
+        }
+      },
+      {
+        type: 'table',
+        title: 'Penalties for Non-Compliance',
+        tableData: {
+          headers: ['Default', 'Penalty / Interest'],
+          rows: [
+            ['Late ITR Filing', '₹1,000 to ₹5,000 under Section 234F'],
+            ['TDS Non-filing', '₹200 per day under Section 234E'],
+            ['Underreporting of Income', '50%-200% of tax due'],
+            ['Non-payment of Advance Tax', 'Interest under Sections 234B and 234C']
           ]
         }
       }
@@ -372,50 +575,85 @@ export const SERVICES_DATA: RichService[] = [
   {
     id: 'gst',
     title: 'Indirect Tax Services / GST',
-    description: 'End-to-end GST solutions including registration, monthly returns (GSTR-1, GSTR-3B), annual reconciliation, and dispute resolution.',
+    description: 'Goods and Services Tax (GST) is a comprehensive indirect tax levied on the supply of goods and services in India. We handle registration, monthly/annual return filings, and dispute resolutions.',
     detailedPoints: [
-      'Fast GST registration and GSTIN issuance',
-      'Accurate filing of GSTR-1 & GSTR-3B monthly',
-      'Input Tax Credit (ITC) optimization and advice',
-      'Responding to GST notices and cancellations'
+      'Fast GST registration and GSTIN setup',
+      'Monthly GSTR-1 and GSTR-3B filings',
+      'Input Tax Credit (ITC) optimization',
+      'Handling of GST notices and cancellations'
     ],
-    icon: 'Layers',
+    icon: 'FileCheck',
     category: 'corporate',
-    badge: 'GST Office',
-    tagline: 'Comprehensive, end-to-end GST compliance, return filings, and legal tax planning.',
+    badge: 'GST',
+    tagline: 'Comprehensive, end-to-end GST return filing and registry.',
     sections: [
       {
         type: 'text',
         title: 'What is GST Registration?',
-        content: 'Goods and Services Tax (GST) is a comprehensive indirect tax levied on the supply of goods and services in India. GST Registration is mandatory for certain businesses exceeding statutory turnover limits and optional (voluntary) for others seeking input tax advantages.'
+        content: 'Goods and Services Tax (GST) is a comprehensive indirect tax levied on the supply of goods and services in India. GST Registration is mandatory for certain businesses and optional (voluntary) for others to avail input tax benefits.'
       },
       {
         type: 'table',
         title: 'Who Needs GST Registration?',
         tableData: {
-          headers: ['Business Category', 'Threshold Limit / Requirement'],
+          headers: ['Criteria', 'Threshold Limit'],
           rows: [
-            ['Turnover for Goods (Normal Category States)', 'Above ₹40 Lakhs in a financial year'],
-            ['Turnover for Services (Normal Category States)', 'Above ₹20 Lakhs in a financial year'],
-            ['Turnover for Special Category States', 'Above ₹10 Lakhs in a financial year'],
-            ['Interstate Supply of Goods/Services', 'Mandatory regardless of annual turnover'],
-            ['E-commerce Sellers (Amazon, Flipkart, etc.)', 'Mandatory from the start of operations'],
-            ['Casual / Non-resident Taxable Persons', 'Mandatory for short-term sales or exhibitions'],
-            ['Reverse Charge Mechanism (RCM) applicability', 'Mandatory for buyers of specified goods/services']
+            ['Turnover for Goods (Normal States)', 'Above ₹40 Lakhs'],
+            ['Turnover for Services', 'Above ₹20 Lakhs'],
+            ['Turnover for Goods/Services (Special States)', 'Above ₹10 Lakhs'],
+            ['Interstate Supply (Goods/Services)', 'Mandatory regardless of turnover'],
+            ['E-commerce Sellers (Amazon, Flipkart)', 'Mandatory'],
+            ['Casual / Non-resident taxable persons', 'Mandatory'],
+            ['Input Service Distributor (ISD)', 'Mandatory'],
+            ['Reverse Charge Mechanism (RCM)', 'Mandatory']
+          ]
+        }
+      },
+      {
+        type: 'list',
+        title: 'Required Documents for GST',
+        content: [
+          'Proprietorship: PAN Card, Aadhaar Card, Photo, Address proof of business (Electricity bill/Rent agreement), Bank details (Cancelled cheque/Passbook).',
+          'Partnership/LLP: PAN of Partnership/LLP, Deed/Agreement, PAN & Aadhaar of Partners, Business Address proof, Bank details.',
+          'Pvt Ltd Company: PAN of Company, COI, MOA & AOA, PAN & Aadhaar of Directors, Board Resolution, Address proof, Bank details.'
+        ]
+      },
+      {
+        type: 'steps',
+        title: 'Step-by-Step GST Registration Process',
+        content: [
+          '1. Visit GST Portal (www.gst.gov.in) and click on “New Registration”.',
+          '2. Fill Part A: Legal Name (as per PAN), PAN, Email, and Mobile (for OTP).',
+          '3. Receive TRN (Temporary Reference Number) and open Part B.',
+          '4. Fill Part B: Business details, Promoter details, Place of business, upload documents.',
+          '5. Verification via DSC/EVC and generate 15-digit ARN.',
+          '6. Scrutiny takes 3–7 working days, followed by GSTIN issuance.'
+        ]
+      },
+      {
+        type: 'table',
+        title: 'GST Return Filing Forms',
+        tableData: {
+          headers: ['Form', 'Purpose', 'Frequency'],
+          rows: [
+            ['GSTR-1', 'Outward Supplies', 'Monthly'],
+            ['GSTR-3B', 'Summary Return', 'Monthly'],
+            ['GSTR-4', 'For Composition Dealers', 'Annually'],
+            ['GSTR-9', 'Annual Return', 'Annually'],
+            ['GSTR-9C', 'Reconciliation Statement', 'Annually (turnover > ₹5 Cr)']
           ]
         }
       },
       {
         type: 'table',
-        title: 'GST Return Filing Forms & Frequency',
+        title: 'Penalties & Benefits of GST',
         tableData: {
-          headers: ['Form Name', 'Purpose of Form', 'Filing Frequency'],
+          headers: ['Offense / Benefit', 'Statutory Penalty / Value'],
           rows: [
-            ['GSTR-1', 'Details of Outward Supplies (sales invoice data)', 'Monthly or Quarterly (QRMP)'],
-            ['GSTR-3B', 'Summary return of sales, purchases, and taxes paid', 'Monthly'],
-            ['GSTR-4', 'Simplified annual return for Composition Dealers', 'Annually'],
-            ['GSTR-9', 'Comprehensive Annual Return for regular taxpayers', 'Annually'],
-            ['GSTR-9C', 'Self-certified reconciliation statement (turnover > ₹5 Cr)', 'Annually']
+            ['Not registering under GST (if liable)', '₹10,000 or 100% of tax due (whichever is higher)'],
+            ['Late registration', 'Interest @ 18% p.a. on tax payable'],
+            ['Wrong declaration', 'Up to ₹25,000 fine'],
+            ['Key Benefits', 'Legal status as supplier, pass ITC, register on e-commerce, expand PAN India']
           ]
         }
       }
@@ -424,76 +662,89 @@ export const SERVICES_DATA: RichService[] = [
   {
     id: 'bookkeeping',
     title: 'Bookkeeping',
-    description: 'Accurate and daily financial ledger recording, bank reconciliation, cash flow tracking, and custom monthly financial reporting.',
+    description: 'Bookkeeping is the systematic recording, organizing, and tracking of a business’s financial transactions on a daily basis. It’s the foundation of accounting and financial reporting.',
     detailedPoints: [
-      'Double-entry computerized ledger tracking',
-      'Expert bank and credit card reconciliations',
-      'Accurate profit & loss and balance sheet reports',
-      'Seamless payroll processing and payroll tax calculation'
+      'Recording sales & purchase invoices',
+      'Daily receipts & payments ledger entry',
+      'Bank and credit card reconciliations',
+      'Payroll and year-end financials'
     ],
     icon: 'BookOpen',
     category: 'corporate',
-    badge: 'Accounting',
-    tagline: 'Establish robust financial foundations with daily transaction recording and bookkeeping.',
+    badge: 'Bookkeeping',
+    tagline: 'Establish robust financial foundations with daily computerized tracking.',
     sections: [
       {
         type: 'text',
         title: 'What is Bookkeeping?',
-        content: 'Bookkeeping is the systematic recording, organizing, and tracking of a business’s financial transactions on a daily basis. It forms the solid foundation of all subsequent accounting, audits, tax preparation, and corporate financial reporting.'
+        content: 'Bookkeeping is the systematic recording, organizing, and tracking of a business’s financial transactions on a daily basis. It’s the foundation of accounting and financial reporting.'
       },
       {
         type: 'list',
-        title: 'Key Components of Bookkeeping',
+        title: 'Types of Bookkeeping Systems',
         content: [
-          'Chart of Accounts (COA) — Custom lists of all assets, liabilities, equity, revenues, and expenses.',
-          'Daybooks / Journals — Chronological logging of transactions with complete debit-credit records.',
-          'General Ledgers — Categorized and summarized database of all accounts.',
-          'Trial Balance — Periodical verification ensuring total debits equal total credits.',
-          'Financial Statements — Profit & Loss, Balance Sheets, and Cash Flow Statements.'
+          'Single-Entry Bookkeeping — One-sided entry (like a personal checkbook). Suitable for small businesses.',
+          'Double-Entry Bookkeeping — Every transaction affects two accounts (debit & credit). Standard system for commercial entities.'
+        ]
+      },
+      {
+        type: 'list',
+        title: 'Key Components & Common Tasks',
+        content: [
+          'Components: Chart of Accounts (COA), Journals (date-wise entry), Ledgers (categorized summary), Trial Balance, and Financial Statements (P&L, Balance Sheet, Cash Flow).',
+          'Tasks: Recording invoices, managing receipts/payments, bank reconciliation, payroll processing, tax computation, and generating reports.'
         ]
       },
       {
         type: 'table',
-        title: 'Manual vs. Online Cloud Bookkeeping',
+        title: 'Manual vs. Online Bookkeeping',
         tableData: {
-          headers: ['Feature', 'Manual / Paper Bookkeeping', 'Online / Cloud Bookkeeping'],
+          headers: ['Manual Bookkeeping', 'Online Bookkeeping'],
           rows: [
-            ['Storage', 'Physical files and paper ledgers', 'Secured cloud databases (Tally, Zoho Books, QB)'],
-            ['Speed', 'Slow, tedious, and manual data entries', 'Real-time sync and automated bank feeds'],
-            ['Errors', 'Highly prone to mathematical mistakes', 'Automated balancing and double-entry safeguards'],
-            ['Backups', 'High risk of physical loss or damage', 'Encrypted backups and secure instant exports']
+            ['Paper records', 'Cloud-based software (Tally, Zoho Books, QuickBooks, Busy, Xero)'],
+            ['Time-consuming', 'Real-time updates & automated entries'],
+            ['Prone to errors', 'Automated calculations'],
+            ['No backup', 'Auto-backup & secure data']
           ]
         }
+      },
+      {
+        type: 'list',
+        title: 'Benefits and Tax Importance',
+        content: [
+          'Better financial control, easier tax filing, simplified audits, decision-making, and bank loan documentation.',
+          'Crucial for GST, TDS, Income Tax compliance, and ROC filings.'
+        ]
       }
     ]
   },
   {
     id: 'registration',
     title: 'Registration Services',
-    description: 'Hassle-free corporate registrations including MSME/Udyam, Import-Export Code (IEC), FSSAI food licenses, PF/ESI registration, and ISO certification.',
+    description: 'Comprehensive business registration services, licensing, certifications, and compliance of statutory labour laws.',
     detailedPoints: [
-      'Provident Fund (PF) & ESI registrations',
-      'MSME/Udyam registration and Startup benefits',
-      'Import-Export Code (IEC) application',
-      'FSSAI food license registration or modification'
+      'PF & ESI Registration & Returns',
+      'Shop & Establishment Registration',
+      'MSME or Udyog Aadhaar registration',
+      'Import Export Code (IEC) & FSSAI licenses'
     ],
     icon: 'FileCheck',
     category: 'cyber-ip',
-    badge: 'Government',
-    tagline: 'Quickly secure government licenses and compliance registrations for your business.',
+    badge: 'Registrations',
+    tagline: 'Hassle-free statutory registrations and compliance.',
     sections: [
       {
         type: 'list',
-        title: 'Comprehensive Registration Services Covered',
+        title: 'Other Registration Services Offered',
         content: [
-          'PF & ESI Registration — Registration and monthly returns filing. Representing clients before Labour Commissioners, managing PF withdrawals, and handling compliances of Labour Laws like Bonus, Gratuity, etc.',
-          'Shop & Establishment Registration — New registrations and official name/address changes on the license.',
-          'MSME / Udyam Registration — Secured online registrations to get subsidies, priority loans, and late payment safeguards.',
-          'Import Export Code (IEC) — Secured from DGFT, mandatory for cross-border shipping.',
-          'Start-up India Registration — Formal recognition to unlock income tax exemptions and patent application concessions.',
-          'FSSAI Food License — State/Central licenses or modifications for restaurants, manufacturers, and traders.',
-          'ISO & NSIC Registration — Secure international standards credentials (ISO 9001, etc.) and government tender privileges.',
-          'Digital Signature Certificate (DSC) — Issuing Class-3 encrypted tokens for ROC, Income Tax, and GST portals.'
+          'Provident Fund (PF) & Employee State Insurance (ESI) Registration — Complete registration, return filing, representation before the Labour Commissioner, PF withdrawals, and compliance of Bonus, Gratuity, and labour laws.',
+          'Shop & Establishment Registration — New applications, renewals, or filing of changes in Address/Name.',
+          'MSME or Udyog Aadhaar Registration — Fast government registration to secure credit benefits.',
+          'Import Export Code (IEC) — Secured from DGFT for import-export business.',
+          'Start-up Registration — Formulating Startup India profiles for tax benefits.',
+          'FSSAI Registration/License — Standard food license, renewals, or modifications.',
+          'ISO & NSIC Registration — Secure international standards and government tender privileges.',
+          'Digital Signature Certificate (DSC) — Issuance of high-security Class-3 keys.'
         ]
       }
     ]
@@ -501,125 +752,57 @@ export const SERVICES_DATA: RichService[] = [
   {
     id: 'traffic-challan',
     title: 'Traffic Challan',
-    description: 'Expert resolution of wrongly issued traffic challans. Appeal automated e-challans, handle court summons, and manage vehicle compliances.',
+    description: 'A Traffic Challan is a legal notice issued by the traffic police for violating traffic rules under the Motor Vehicles Act, 1988. We help contest wrongfully issued challans, manage court summons, and handle RTO blacklistings.',
     detailedPoints: [
-      'Evaluation and contestation of false e-challans',
-      'Representation in Traffic Court for summons',
-      'Bail and release of impounded vehicles',
-      'RTO and transport authority liaison services'
+      'Evaluation of wrong physical/e-challans',
+      'Representation in court for traffic summons',
+      'Bails & quashing of transport penalties',
+      'Liaison for vehicle blacklists & impounds'
     ],
     icon: 'Car',
     category: 'litigation',
-    badge: 'RTO Advisory',
-    tagline: 'Professional legal advisory to handle e-challans, traffic court summons, and vehicle blacklistings.',
+    badge: 'Challan',
+    tagline: 'Expert resolution of traffic summons and e-challans.',
     sections: [
       {
         type: 'text',
         title: 'What is a Traffic Challan?',
-        content: 'A Traffic Challan is a formal legal notice issued by transport authorities or traffic police for violating road safety rules under the Motor Vehicles Act, 1988. It can either be a physical Paper Challan or an automated, camera-generated E-Challan.'
+        content: 'A Traffic Challan is a legal notice issued by the traffic police for violating traffic rules under the Motor Vehicles Act, 1988. It can be a physical Paper Challan or an automated camera-generated E-Challan (using CCTV, speed cameras, ANPR, etc.).'
       },
       {
         type: 'table',
-        title: 'Common Traffic Violations & Statutory Fines',
+        title: 'Common Traffic Violations & Fines (MV Act 2019)',
         tableData: {
-          headers: ['Violation', 'Standard Fine (M.V. Act Amendment 2019)'],
+          headers: ['Violation', 'Fine Amount'],
           rows: [
-            ['Driving without a valid License', '₹5,000'],
-            ['Drunk Driving', '₹10,000 + potential Jail term up to 6 months'],
-            ['Overspeeding', '₹1,000 to ₹2,000 (LMV), ₹2,000 to ₹4,000 (HMV)'],
-            ['Red Light Jumping', '₹1,000'],
-            ['Driving without active insurance', '₹2,000'],
-            ['Not wearing helmet / seatbelt', '₹1,000'],
-            ['Dangerous Driving / Recklessness', '₹5,000 to ₹10,000 + License seizure'],
+            ['Driving without a license', '₹5,000'],
+            ['Drunk driving', '₹10,000 + Jail up to 6 months'],
+            ['Overspeeding', '₹1,000–₹2,000 (LMV), ₹2,000–₹4,000 (HMV)'],
+            ['Red light jumping', '₹1,000'],
+            ['Not wearing helmet/seatbelt', '₹1,000'],
+            ['Using phone while driving', '₹5,000'],
+            ['Driving without insurance', '₹2,000'],
+            ['Dangerous driving', '₹5,000–₹10,000 + License seizure'],
+            ['Overloading (passengers/goods)', '₹2,000 + ₹1,000 per extra passenger'],
             ['Not giving way to emergency vehicles', '₹10,000']
           ]
         }
       },
       {
         type: 'list',
-        title: 'Legal Consequences of Unpaid Challans',
+        title: 'Legal Consequences & Timelines',
         content: [
-          'Court summons sent to your registered address.',
-          'Temporary or permanent suspension of your Driving License.',
-          'Vehicle impounding and blacklisting on the Parivahan RTO network.',
-          'Inability to renew insurance, transfer ownership, or obtain fitness certificates.'
+          'Challans must usually be paid within 60 days.',
+          'If left unpaid, it results in: Court summons, License suspension, Vehicle impounding, Higher penalties or jail, or Blacklisting of the vehicle on the RTO network.'
         ]
       },
       {
         type: 'steps',
-        title: 'How to Contest a Wrong Challan',
+        title: 'How to Check, Pay, and Contest E-Challans',
         content: [
-          'Identify the Issue — Search your challan on the official echallan.parivahan.gov.in portal.',
-          'Gather Evidences — Collect proof (such as dashcam footage, GPS logs, or timestamped photos) showing you were not in violation.',
-          'File a Dispute Online — Submit a dispute grievance explaining the error on the traffic police portal.',
-          'Visit Traffic RTO / Court — If the dispute is unresolved online, attend the nearest traffic branch or court accompanied by an advocate to request quashing of the fine.'
+          '1. Check & Pay Online — Search on Parivahan Portal (echallan.parivahan.gov.in) using vehicle/challan number. Pay via UPI, Net Banking, or mobile apps (Paytm, GPay).',
+          '2. Contest a Wrong Challan — Collect proof (CCTV footage, GPS data, etc.), file a dispute on the traffic website, or approach the Traffic Court with evidence.'
         ]
-      }
-    ]
-  },
-  {
-    id: 'bareacts',
-    title: 'Bare Acts',
-    description: 'Comprehensive digital portal of statutory Indian law codes, penal codes, and judicial interpretations. Complete bare acts references coming soon.',
-    detailedPoints: [
-      'Interactive lookup of statutory Indian law acts',
-      'Latest amendments and constitutional schedules',
-      'Case law comments and judicial precedents',
-      'Complete reference of Indian Penal Code (IPC 1860) live'
-    ],
-    icon: 'Scale',
-    category: 'consultation',
-    badge: 'Legal Portal',
-    tagline: 'Statutory Indian Law reference and digital repository of legal acts.',
-    sections: [
-      {
-        type: 'text',
-        title: 'Bare Acts Library — Coming Soon',
-        content: 'We are building a highly organized, completely cross-referenced database of all major Indian legislations, bare acts, and amendments. From Code of Civil Procedure (CPC) to the latest Bharatiya Nyaya Sanhita (BNS) codes, find clean, searchable databases under one portal.'
-      },
-      {
-        type: 'list',
-        title: 'Available Bare Acts',
-        content: [
-          'The Indian Penal Code, 1860 (HMA / IPC Act 45 of 1860) — Live! Explore the comprehensive penal statutes, offenses, and sections on our interactive sub-page.'
-        ]
-      }
-    ]
-  },
-  {
-    id: 'Indianpenalcode',
-    title: 'Indian Penal Code (Bare Act)',
-    description: 'Fully searchable Indian Penal Code, 1860. Instant access to all 23 chapters, 511 sections, offenses classification, and statutory amendments.',
-    detailedPoints: [
-      'Search all 511 sections instantly',
-      'Clean tabular view of offenses and punishments',
-      'Bail and compoundability classification data',
-      'Full IPC 1860 document references'
-    ],
-    icon: 'Scale',
-    category: 'consultation',
-    badge: 'Statutes',
-    tagline: 'Comprehensive legal lookup for the Indian Penal Code, 1860 (Act No. 45 of 1860).',
-    sections: [
-      {
-        type: 'text',
-        title: 'The Indian Penal Code, 1860',
-        content: 'The Indian Penal Code is the official criminal code of India. It is a comprehensive code intended to cover all substantive aspects of criminal law. Drafted in 1860 on the recommendations of the first Law Commission of India chaired by Thomas Babington Macaulay, it came into force in January 1862. It consists of 23 Chapters and 511 Sections.'
-      },
-      {
-        type: 'table',
-        title: 'Key Statutory Sections Lookup (IPC 1860)',
-        tableData: {
-          headers: ['Section', 'Offense / Description', 'Punishment', 'Bail Type'],
-          rows: [
-            ['Section 302', 'Murder (intentionally causing death)', 'Death sentence, or Life imprisonment, and Fine', 'Non-Bailable'],
-            ['Section 307', 'Attempt to Murder', 'Imprisonment up to 10 years and Fine (or Life if hurt is caused)', 'Non-Bailable'],
-            ['Section 378 / 379', 'Theft (dishonest taking of movable property)', 'Imprisonment up to 3 years, or Fine, or Both', 'Bailable / Warrant'],
-            ['Section 406', 'Criminal Breach of Trust', 'Imprisonment up to 3 years, or Fine, or Both', 'Non-Bailable'],
-            ['Section 420', 'Cheating and dishonestly inducing delivery of property', 'Imprisonment up to 7 years, and Fine', 'Non-Bailable'],
-            ['Section 498A', 'Husband or relative of husband of a woman subjecting her to cruelty', 'Imprisonment up to 3 years and Fine', 'Non-Bailable']
-          ]
-        }
       }
     ]
   }

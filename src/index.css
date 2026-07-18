@@ -28,7 +28,8 @@
 
 /* Focused UI element styles */
 div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) {
-  margin-left: 0px;
+  margin-left: auto;
+  margin-right: auto;
   margin-top: 70px;
   padding-top: 20px;
 }

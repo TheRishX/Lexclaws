@@ -49,19 +49,19 @@ export default function AboutPage() {
         </div>
 
         {/* Brand Narrative Block */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-6 space-y-5">
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center justify-center">
+          <div className="lg:col-span-6 space-y-5 flex flex-col items-center text-center justify-center lg:text-center">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900 text-center w-full">
               Security, Confidentiality & Results
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans font-light">
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans font-light text-center">
               At LexClaws, we believe that legal help should be empowering, not overwhelming. We are dedicated to providing reliable, affordable, and expert legal services that are tailored to your unique needs — whether you're an individual, a startup, or an established business.
             </p>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans font-light">
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans font-light text-center">
               Backed by a team of seasoned legal professionals, we bring clarity to complex legal matters and help you navigate challenges with confidence and ease. From civil disputes to corporate compliance, family matters to criminal defense, our expertise covers a wide spectrum of legal domains — all under one roof.
             </p>
             
-            <div className="bg-white border border-slate-150 p-5 rounded-2xl flex items-start gap-4">
+            <div className="bg-white border border-slate-150 p-5 rounded-2xl flex flex-col sm:flex-row items-center text-center gap-4 max-w-md mx-auto">
               <div className="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-5 h-5 text-[#b5945b]" />
               </div>
@@ -74,9 +74,9 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-6 flex flex-col items-center justify-center w-full">
             {/* Embedded Video Presentation Box */}
-            <div className="relative aspect-video w-full rounded-3xl overflow-hidden border border-slate-200/60 shadow-xl bg-slate-950 group">
+            <div className="relative aspect-video w-full max-w-xl rounded-3xl overflow-hidden border border-slate-200/60 shadow-xl bg-slate-950 group">
               <iframe
                 className="absolute inset-0 w-full h-full"
                 src="https://www.youtube.com/embed/PjoWWAl6uYQ"
@@ -93,8 +93,8 @@ export default function AboutPage() {
         </div>
 
         {/* Mission and Vision Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6">
-          <div className="bg-white border border-slate-150 rounded-3xl p-6 sm:p-8 space-y-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6 justify-center">
+          <div className="bg-white border border-slate-150 rounded-3xl p-6 sm:p-8 space-y-4 flex flex-col items-center text-center">
             <div className="w-12 h-12 rounded-2xl bg-[#F5F1E6] flex items-center justify-center text-[#826639]">
               <Target className="w-6 h-6" />
             </div>
@@ -106,7 +106,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-slate-150 rounded-3xl p-6 sm:p-8 space-y-4">
+          <div className="bg-white border border-slate-150 rounded-3xl p-6 sm:p-8 space-y-4 flex flex-col items-center text-center">
             <div className="w-12 h-12 rounded-2xl bg-[#F5F1E6] flex items-center justify-center text-[#826639]">
               <Eye className="w-6 h-6" />
             </div>
