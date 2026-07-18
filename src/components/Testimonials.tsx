@@ -119,23 +119,7 @@ export default function Testimonials() {
           </div>
         </div>
 
-        {/* Global Net Trust Panel */}
-        <div className="mt-14 p-6 bg-slate-50 rounded-xl border border-slate-150 flex flex-col sm:flex-row items-center justify-around gap-6">
-          <div className="text-center">
-            <div className="font-serif text-xl sm:text-2xl font-bold text-slate-900">4.9 / 5★</div>
-            <div className="text-[10px] text-slate-400 uppercase tracking-widest font-mono font-medium">Google Reviews</div>
-          </div>
-          <div className="h-px sm:h-8 w-12 sm:w-px bg-slate-200" />
-          <div className="text-center">
-            <div className="font-serif text-xl sm:text-2xl font-bold text-slate-900">100% Client</div>
-            <div className="text-[10px] text-slate-400 uppercase tracking-widest font-mono font-medium">Confidential Standard</div>
-          </div>
-          <div className="h-px sm:h-8 w-12 sm:w-px bg-slate-200" />
-          <div className="text-center">
-            <div className="font-serif text-xl sm:text-2xl font-bold text-slate-900">Pan India</div>
-            <div className="text-[10px] text-slate-400 uppercase tracking-widest font-mono font-medium">Benches Represented</div>
-          </div>
-        </div>
+
 
       </div>
     </section>

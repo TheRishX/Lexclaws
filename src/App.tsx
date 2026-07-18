@@ -19,10 +19,8 @@ import About from './components/About';
 import ServicesSection from './components/ServicesSection';
 import PracticeAreasSection from './components/PracticeAreasSection';
 import WhyChooseUs from './components/WhyChooseUs';
-import TeamSection from './components/TeamSection';
 import ClientsSection from './components/ClientsSection';
 import Testimonials from './components/Testimonials';
-import BlogsSection from './components/BlogsSection';
 import ContactSection from './components/ContactSection';
 
 export default function App() {
@@ -52,9 +50,7 @@ export default function App() {
           <ServicesSection />
           <PracticeAreasSection />
           <WhyChooseUs />
-          <TeamSection />
           <ClientsSection />
-          <BlogsSection />
           <Testimonials />
           <ContactSection />
         </>
@@ -109,9 +105,7 @@ export default function App() {
         <ServicesSection />
         <PracticeAreasSection />
         <WhyChooseUs />
-        <TeamSection />
         <ClientsSection />
-        <BlogsSection />
         <Testimonials />
         <ContactSection />
       </>

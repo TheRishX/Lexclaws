@@ -6,10 +6,11 @@ interface ContactPopupsProps {
   isOpen: boolean;
   type: 'call' | 'whatsapp' | null;
   contextName: string;
+  customMessage?: string;
   onClose: () => void;
 }
 
-export default function ContactPopups({ isOpen, type, contextName, onClose }: ContactPopupsProps) {
+export default function ContactPopups({ isOpen, type, contextName, customMessage, onClose }: ContactPopupsProps) {
   // Prevent background scrolling when modal is open
   useEffect(() => {
     if (isOpen) {
@@ -31,7 +32,7 @@ export default function ContactPopups({ isOpen, type, contextName, onClose }: Co
   };
 
   const formattedContext = contextName.toUpperCase();
-  const prePopulatedQuery = `Hello Lex Claws Advocates, I am seeking legal representation regarding: 'Services Inquiry for: ${contextName}'. Please connect me to a senior advocate.`;
+  const prePopulatedQuery = customMessage || `Hello Lex Claws Advocates, I am seeking legal representation regarding: 'Services Inquiry for: ${contextName}'. Please connect me to a senior advocate.`;
 
   const handleProceedWhatsApp = () => {
     const encodedText = encodeURIComponent(prePopulatedQuery);

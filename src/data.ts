@@ -703,14 +703,6 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
     content: 'Lexclaws handled our income tax appeals with precision. Very satisfied with their legal support.',
     rating: 5,
     date: 'May 2026'
-  },
-  {
-    id: 't-5',
-    name: 'Shubham Goswami',
-    role: 'Owner of Bulk Prints & Vidya Patra',
-    content: 'Bookkeeping and financial reports are accurate and delivered on time. Trusted accounting partner.',
-    rating: 5,
-    date: 'June 2026'
   }
 ];
 

@@ -1,6 +1,18 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Building, ShieldCheck, Zap, Globe, HeartHandshake, Briefcase, ChevronRight, MessageSquare, PhoneCall } from 'lucide-react';
+import { 
+  Building, 
+  ShieldCheck, 
+  Zap, 
+  Globe, 
+  HeartHandshake, 
+  Briefcase, 
+  ChevronRight, 
+  MessageSquare, 
+  Scale, 
+  Sparkles,
+  Phone
+} from 'lucide-react';
 import ContactPopups from './ContactPopups';
 
 interface ClientSegment {
@@ -69,6 +81,7 @@ export default function ClientsSection() {
     isOpen: boolean;
     type: 'call' | 'whatsapp' | null;
     contextName: string;
+    customMessage?: string;
   }>({
     isOpen: false,
     type: null,
@@ -79,7 +92,15 @@ export default function ClientsSection() {
     setPopupState({
       isOpen: true,
       type,
-      contextName: `Corporate Counsel: ${segmentName}`
+      contextName: `Corporate Counsel for ${segmentName}`
+    });
+  };
+
+  const triggerGeneralCTA = (type: 'call' | 'whatsapp') => {
+    setPopupState({
+      isOpen: true,
+      type,
+      contextName: 'Corporate Compliance Retainer Assessment'
     });
   };
 
@@ -96,28 +117,9 @@ export default function ClientsSection() {
             Trusted by Creators, Startups & Global Enterprises
           </h2>
           <div className="w-16 h-[2px] bg-[#b5945b] mx-auto mt-4"></div>
-          <p className="text-sm md:text-base text-slate-600 font-sans leading-relaxed max-w-2xl mx-auto">
+          <p className="text-xs sm:text-sm text-slate-600 font-sans leading-relaxed sm:leading-loose tracking-wide max-w-2xl mx-auto">
             From single-member startups to high-volume cross-border exporters, we manage compliance filings, statutory registrations, and IP safeguards.
           </p>
-        </div>
-
-        {/* Stats Grid Dashboard */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-          {[
-            { value: '12,000+', label: 'Filings Handled Successfully' },
-            { value: '99.4%', label: 'Objection Acceptance Rate' },
-            { value: '₹500Cr+', label: 'Client Asset Liability Safeguarded' },
-            { value: '24/7', label: 'Express WhatsApp Support Coverage' }
-          ].map((stat, i) => (
-            <div key={i} className="bg-[#FCFAF6] border border-slate-150 p-6 rounded-2xl text-center shadow-sm hover:border-[#b5945b]/30 transition-all">
-              <span className="block font-serif text-3xl md:text-4xl font-bold text-slate-950">
-                {stat.value}
-              </span>
-              <span className="block font-sans text-xs font-semibold text-slate-500 uppercase tracking-wide mt-2">
-                {stat.label}
-              </span>
-            </div>
-          ))}
         </div>
 
         {/* Client Segments Grid */}
@@ -159,7 +161,7 @@ export default function ClientsSection() {
                     {segment.name}
                   </h3>
                   
-                  <p className="text-xs sm:text-sm text-slate-600 font-sans leading-relaxed mt-2.5">
+                  <p className="text-xs sm:text-sm text-slate-600 font-sans leading-relaxed sm:leading-loose tracking-wide mt-2.5">
                     {segment.description}
                   </p>
                 </div>
@@ -184,42 +186,48 @@ export default function ClientsSection() {
           })}
         </div>
 
-        {/* Corporate Trust Prompt banner */}
-        <div className="mt-16 bg-slate-950 text-white rounded-3xl p-8 md:p-12 border border-[#b5945b]/20 relative overflow-hidden">
-          <div className="absolute right-0 bottom-0 top-0 w-1/3 opacity-5 pointer-events-none">
-            <Building className="w-full h-full text-[#b5945b]" />
-          </div>
+        {/* Clean, Elegant, Minimalist Thin CTA Strip with proper 6D compliance details */}
+        <div className="mt-20 bg-slate-950 text-white rounded-2xl border border-[#b5945b]/25 relative overflow-hidden shadow-xl p-8 md:p-10 flex flex-col lg:flex-row items-center justify-between gap-8">
           
-          <div className="relative z-10 max-w-3xl flex flex-col md:flex-row items-center justify-between gap-8">
-            <div className="space-y-3.5 text-center md:text-left">
-              <span className="text-xs font-semibold uppercase tracking-widest text-[#b5945b] block">
-                Enterprise & Startup Packages
+          {/* Ambient Gold Ornaments */}
+          <div className="absolute right-0 top-0 w-64 h-64 rounded-full bg-[#b5945b]/5 blur-[80px] pointer-events-none"></div>
+          <div className="absolute left-0 bottom-0 w-64 h-64 rounded-full bg-[#826639]/5 blur-[80px] pointer-events-none"></div>
+
+          {/* Typography & Copy */}
+          <div className="relative z-10 max-w-2xl text-center lg:text-left space-y-3">
+            <div className="flex items-center justify-center lg:justify-start gap-2">
+              <Sparkles className="w-4 h-4 text-[#b5945b] animate-pulse" />
+              <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#b5945b]">
+                Modular Corporate Retainers
               </span>
-              <h3 className="text-2xl font-serif font-bold tracking-tight">
-                Require Comprehensive Monthly Filing Support?
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-350 leading-relaxed font-sans max-w-xl">
-                We design specialized retainer packages encompassing daily bookkeeping, monthly GST filings, quarterly secretarial reporting, and regular trademark monitoring.
-              </p>
             </div>
-            
-            <div className="shrink-0 flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-              <button
-                onClick={() => triggerIntake('whatsapp', 'Enterprise Monthly Retainer')}
-                className="cursor-pointer text-xs font-semibold uppercase tracking-widest bg-[#00A86B] hover:bg-[#00965E] text-white py-3 px-6 rounded-lg text-center flex items-center justify-center gap-1.5 transition-colors"
-              >
-                <MessageSquare className="w-4 h-4 fill-white text-[#00A86B]" style={{ stroke: '#00A86B' }} />
-                WhatsApp Advisory
-              </button>
-              <button
-                onClick={() => triggerIntake('call', 'Enterprise Monthly Retainer')}
-                className="cursor-pointer text-xs font-semibold uppercase tracking-widest bg-transparent hover:bg-white/10 text-white border border-slate-700 py-3 px-6 rounded-lg text-center flex items-center justify-center gap-1.5 transition-colors"
-              >
-                <PhoneCall className="w-4 h-4 text-[#b5945b]" />
-                Call Desk
-              </button>
-            </div>
+            <h3 className="text-xl sm:text-2xl font-serif font-bold tracking-tight text-white leading-tight">
+              Design a Proper 6-Dimension Compliance Framework
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-350 leading-relaxed font-sans tracking-wide">
+              Secure dedicated counsel for Books of Accounts, periodic GST filings, active Trademark protection registry, ROC secretarial governance, and TDS compliance starting immediately.
+            </p>
           </div>
+
+          {/* Quick High-Contrast Actions */}
+          <div className="relative z-10 flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto sm:justify-center shrink-0">
+            <button
+              onClick={() => triggerGeneralCTA('whatsapp')}
+              className="cursor-pointer w-full sm:w-auto text-[11px] font-bold uppercase tracking-widest bg-[#00A86B] hover:bg-[#00965E] text-white py-3.5 px-6 rounded-xl text-center flex items-center justify-center gap-2 transition-all shadow-md active:scale-95"
+            >
+              <MessageSquare className="w-4 h-4 fill-white text-[#00A86B]" style={{ stroke: '#00A86B' }} />
+              WhatsApp Retainer Consultation
+            </button>
+            
+            <button
+              onClick={() => triggerGeneralCTA('call')}
+              className="cursor-pointer w-full sm:w-auto text-[11px] font-bold uppercase tracking-widest bg-transparent hover:bg-white/10 text-white border border-slate-700 hover:border-slate-500 py-3.5 px-6 rounded-xl text-center flex items-center justify-center gap-2 transition-all active:scale-95"
+            >
+              <Phone className="w-4 h-4 text-[#b5945b]" />
+              Book Call Assessment
+            </button>
+          </div>
+
         </div>
 
       </div>
@@ -229,6 +237,7 @@ export default function ClientsSection() {
         isOpen={popupState.isOpen}
         type={popupState.type}
         contextName={popupState.contextName}
+        customMessage={popupState.customMessage}
         onClose={() => setPopupState({ isOpen: false, type: null, contextName: '' })}
       />
     </section>

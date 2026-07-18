@@ -16,7 +16,9 @@ import {
   FileCheck,
   Car,
   Phone,
-  MessageCircle
+  MessageCircle,
+  ChevronDown,
+  ChevronUp
 } from 'lucide-react';
 import { SERVICES_DATA, RichService, BRAND_INFO } from '../data';
 import ContactPopups from './ContactPopups';
@@ -40,6 +42,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
 
 export default function ServicesSection() {
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'litigation' | 'corporate' | 'cyber-ip' | 'consultation'>('all');
+  const [isExpanded, setIsExpanded] = useState(false);
   const [popupState, setPopupState] = useState<{ isOpen: boolean; type: 'call' | 'whatsapp' | null; contextName: string }>({
     isOpen: false,
     type: null,
@@ -57,6 +60,14 @@ export default function ServicesSection() {
   const filteredServices = selectedCategory === 'all'
     ? SERVICES_DATA
     : SERVICES_DATA.filter(service => service.category === selectedCategory);
+
+  // Limit initially to 6 services to keep the homepage clutter-free and clean.
+  const displayedServices = isExpanded ? filteredServices : filteredServices.slice(0, 6);
+
+  const handleCategoryChange = (catId: 'all' | 'litigation' | 'corporate' | 'cyber-ip' | 'consultation') => {
+    setSelectedCategory(catId);
+    setIsExpanded(false);
+  };
 
   const openPopup = (type: 'call' | 'whatsapp', serviceTitle: string, e?: React.MouseEvent) => {
     if (e) {
@@ -98,7 +109,7 @@ export default function ServicesSection() {
           {categories.map((cat) => (
             <button
               key={cat.id}
-              onClick={() => setSelectedCategory(cat.id as any)}
+              onClick={() => handleCategoryChange(cat.id as any)}
               className={`cursor-pointer px-4 sm:px-5 py-2.5 rounded-full text-xs font-sans font-medium uppercase tracking-wider transition-all border ${
                 selectedCategory === cat.id
                   ? 'bg-slate-900 border-slate-900 text-white shadow-sm'
@@ -113,7 +124,7 @@ export default function ServicesSection() {
         {/* Services Grid with Custom UI Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <AnimatePresence mode="popLayout">
-            {filteredServices.map((service, idx) => {
+            {displayedServices.map((service, idx) => {
               const IconComponent = iconMap[service.icon] || Scale;
               return (
                 <motion.div
@@ -125,7 +136,7 @@ export default function ServicesSection() {
                   key={service.id}
                   onClick={() => handleCardClick(service.id)}
                   id={`service-card-${service.id}`}
-                  className="cursor-pointer bg-white border border-slate-150 rounded-3xl overflow-hidden hover:border-[#b5945b] transition-all flex flex-col justify-between group shadow-sm hover:shadow-lg h-auto"
+                  className="cursor-pointer bg-white border border-slate-150 rounded-3xl overflow-hidden hover:border-[#b5945b] transition-all flex flex-col justify-between group shadow-sm hover:shadow-lg h-full"
                 >
                   {/* Top content area with generous padding */}
                   <div className="p-6 sm:p-7 space-y-5">
@@ -150,7 +161,7 @@ export default function ServicesSection() {
                         {service.tagline}
                       </p>
 
-                      <p className="text-xs sm:text-sm text-slate-600 font-sans leading-relaxed sm:leading-loose font-normal tracking-wide line-clamp-3">
+                      <p className="text-xs sm:text-sm text-slate-650 leading-relaxed sm:leading-loose font-sans font-normal tracking-wide line-clamp-3">
                         {service.description}
                       </p>
                     </div>
@@ -190,6 +201,28 @@ export default function ServicesSection() {
             })}
           </AnimatePresence>
         </div>
+
+        {/* Expand / Collapse Button Panel */}
+        {filteredServices.length > 6 && (
+          <div className="flex justify-center mt-12">
+            <button
+              onClick={() => setIsExpanded(!isExpanded)}
+              className="cursor-pointer group inline-flex items-center gap-2.5 border border-[#b5945b]/45 bg-white hover:bg-slate-950 hover:text-white transition-all text-slate-950 font-sans text-xs font-semibold uppercase tracking-widest py-3.5 px-8 rounded-full shadow-md hover:shadow-xl hover:border-slate-950 -translate-y-0 hover:-translate-y-0.5 active:scale-95"
+            >
+              {isExpanded ? (
+                <>
+                  <span>Show Fewer Services</span>
+                  <ChevronUp className="w-4 h-4 text-[#826639] group-hover:text-white transition-transform" />
+                </>
+              ) : (
+                <>
+                  <span>View All Services ({filteredServices.length})</span>
+                  <ChevronDown className="w-4 h-4 text-[#826639] group-hover:text-white transition-transform" />
+                </>
+              )}
+            </button>
+          </div>
+        )}
 
         {/* Quick Help Callout inside Services section */}
         <div className="mt-14 p-6 sm:p-8 bg-gradient-to-r from-slate-900 to-slate-800 rounded-2xl text-white flex flex-col sm:flex-row items-center justify-between gap-6">
