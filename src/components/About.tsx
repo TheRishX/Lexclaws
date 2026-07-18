@@ -110,7 +110,7 @@ export default function About() {
 
           {/* Extra Bottom Trust Footer inside About */}
           <div className="mt-10 pt-6 border-t border-slate-150 text-center flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6 text-xs text-slate-500 font-sans">
-            <div>🚀 Serving with {BRAND_INFO.size} legal support nodes</div>
+            <div>🚀 Serving with 50+ legal support advocates</div>
             <div className="hidden sm:block text-[#826639]">•</div>
             <div>🏛️ Active chambers registered in New Delhi, Delhi</div>
             <div className="hidden sm:block text-[#826639]">•</div>

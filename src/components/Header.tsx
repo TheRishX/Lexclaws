@@ -3,13 +3,13 @@ import { Scale, Menu, X, Phone } from 'lucide-react';
 import { BRAND_INFO } from '../data';
 
 interface HeaderProps {
-  onScrollToSection: (sectionId: string) => void;
-  activeSection: string;
+  currentRoute?: string;
 }
 
-export default function Header({ onScrollToSection, activeSection }: HeaderProps) {
+export default function Header({ currentRoute: propRoute }: HeaderProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [localRoute, setLocalRoute] = useState(window.location.hash || '#/');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,20 +20,41 @@ export default function Header({ onScrollToSection, activeSection }: HeaderProps
       }
     };
 
+    const handleHashChange = () => {
+      setLocalRoute(window.location.hash || '#/');
+    };
+
     window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener('hashchange', handleHashChange);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('hashchange', handleHashChange);
+    };
   }, []);
 
+  const currentRoute = propRoute || localRoute;
+
   const navItems = [
-    { id: 'hero', label: 'Home' },
-    { id: 'about', label: 'About' },
-    { id: 'services', label: 'Services' },
-    { id: 'blogs', label: 'Updates' },
-    { id: 'contact', label: 'Contact' },
+    { id: 'hero', label: 'Home', hash: '#/' },
+    { id: 'about', label: 'About', hash: '#/about' },
+    { id: 'services', label: 'Services', hash: '#/services' },
+    { id: 'blogs', label: 'Updates', hash: '#/updates' },
+    { id: 'contact', label: 'Contact', hash: '#/contact' },
   ];
 
-  const handleNavClick = (id: string) => {
-    onScrollToSection(id);
+  const isItemActive = (itemId: string) => {
+    const cleanRoute = currentRoute.replace('#/', '');
+    if (itemId === 'hero' && (cleanRoute === '' || cleanRoute === '/')) return true;
+    if (itemId === 'about' && cleanRoute === 'about') return true;
+    if (itemId === 'services' && (cleanRoute === 'services' || cleanRoute.startsWith('services/'))) return true;
+    if (itemId === 'blogs' && (cleanRoute === 'updates' || cleanRoute === 'blogs' || cleanRoute.startsWith('updates/') || cleanRoute.startsWith('blog/'))) return true;
+    if (itemId === 'contact' && cleanRoute === 'contact') return true;
+    return false;
+  };
+
+  const handleNavClick = (hash: string) => {
+    window.location.hash = hash;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     setIsOpen(false);
   };
 
@@ -68,7 +89,7 @@ export default function Header({ onScrollToSection, activeSection }: HeaderProps
             <div
               id="header-brand"
               className="flex items-center gap-2 cursor-pointer group flex-shrink-0"
-              onClick={() => handleNavClick('hero')}
+              onClick={() => handleNavClick('#/')}
             >
               <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-[#b5945b]/30 flex items-center justify-center bg-[#F5F1E6] transition-transform duration-300 group-hover:rotate-12">
                 <Scale className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-[#826639]" />
@@ -88,15 +109,15 @@ export default function Header({ onScrollToSection, activeSection }: HeaderProps
               {navItems.map((item) => (
                 <button
                   key={item.id}
-                  onClick={() => handleNavClick(item.id)}
+                  onClick={() => handleNavClick(item.hash)}
                   className={`text-xs xl:text-sm font-semibold tracking-wider uppercase transition-colors relative py-1 cursor-pointer ${
-                    activeSection === item.id
+                    isItemActive(item.id)
                       ? 'text-[#826639]'
                       : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
                   {item.label}
-                  {activeSection === item.id && (
+                  {isItemActive(item.id) && (
                     <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#826639] rounded" />
                   )}
                 </button>
@@ -113,7 +134,7 @@ export default function Header({ onScrollToSection, activeSection }: HeaderProps
                 <span>Call Team</span>
               </a>
               <button
-                onClick={() => handleNavClick('contact')}
+                onClick={() => handleNavClick('#/contact')}
                 className="cursor-pointer bg-slate-900 hover:bg-[#826639] text-[10px] xl:text-xs font-bold uppercase tracking-wider py-2 px-3 xl:py-2.5 xl:px-5 rounded transition-all duration-300 shadow-sm hover:shadow-[#b5945b]/10 hover:shadow-md text-white"
               >
                 Book Consultancy
@@ -147,16 +168,16 @@ export default function Header({ onScrollToSection, activeSection }: HeaderProps
             {navItems.map((item) => (
               <button
                 key={item.id}
-                onClick={() => handleNavClick(item.id)}
+                onClick={() => handleNavClick(item.hash)}
                 className={`w-full text-left font-serif text-lg py-3 px-4 rounded-md transition-all flex items-center justify-between ${
-                  activeSection === item.id
+                  isItemActive(item.id)
                     ? 'bg-[#F5F1E6]/40 text-[#826639] font-semibold border-l-2 border-[#b5945b]'
                     : 'text-slate-700 hover:bg-slate-100 hover:text-slate-900'
                 }`}
               >
                 <span>{item.label}</span>
                 <span className="text-[11px] font-mono opacity-40">
-                  {activeSection === item.id ? 'active' : ''}
+                  {isItemActive(item.id) ? 'active' : ''}
                 </span>
               </button>
             ))}
@@ -175,7 +196,7 @@ export default function Header({ onScrollToSection, activeSection }: HeaderProps
                 Call Advocate
               </a>
               <button
-                onClick={() => handleNavClick('contact')}
+                onClick={() => handleNavClick('#/contact')}
                 className="bg-slate-900 hover:bg-[#826639] text-white text-xs font-semibold py-3 px-4 rounded text-center transition-colors"
               >
                 Consult Online

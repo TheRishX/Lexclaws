@@ -25,3 +25,11 @@
 .gold-hover-glow:hover {
   box-shadow: 0 10px 30px rgba(181, 148, 91, 0.12);
 }
+
+/* Focused UI element styles */
+div#root:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) {
+  padding-left: 32px;
+  padding-top: 0px;
+  margin-top: 10px;
+}
+

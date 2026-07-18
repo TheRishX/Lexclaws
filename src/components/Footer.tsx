@@ -3,11 +3,16 @@ import { Scale, Facebook, Linkedin, ArrowUp, ShieldAlert, Mail } from 'lucide-re
 import { BRAND_INFO } from '../data';
 
 interface FooterProps {
-  onScrollToSection: (sectionId: string) => void;
+  onScrollToSection?: (sectionId: string) => void;
 }
 
 export default function Footer({ onScrollToSection }: FooterProps) {
   const handleScrollTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleLinkClick = (hash: string) => {
+    window.location.hash = hash;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -22,7 +27,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
           <div className="md:col-span-4 space-y-4">
             <div
               className="flex items-center gap-2.5 cursor-pointer group"
-              onClick={() => onScrollToSection('hero')}
+              onClick={() => handleLinkClick('#/')}
             >
               <div className="w-10 h-10 rounded-full border border-[#b5945b]/30 flex items-center justify-center bg-slate-900 transition-colors group-hover:border-[#b5945b]">
                 <Scale className="w-5 h-5 text-[#b5945b]" />
@@ -75,27 +80,22 @@ export default function Footer({ onScrollToSection }: FooterProps) {
           <div className="md:col-span-3 space-y-4">
             <h4 className="font-serif font-bold text-sm text-white tracking-widest uppercase">Quick Links</h4>
             <ul className="space-y-2.5 text-xs">
-              {['Home', 'About', 'Services', 'Practice Areas', 'Why Us', 'Blogs', 'Testimonials'].map((label) => {
-                const map: Record<string, string> = {
-                  'Home': 'hero',
-                  'About': 'about',
-                  'Services': 'services',
-                  'Practice Areas': 'practice-areas',
-                  'Why Us': 'choose-us',
-                  'Blogs': 'blogs',
-                  'Testimonials': 'testimonials'
-                };
-                return (
-                  <li key={label}>
-                    <button
-                      onClick={() => onScrollToSection(map[label])}
-                      className="cursor-pointer text-slate-400 hover:text-white hover:underline block text-left"
-                    >
-                      {label}
-                    </button>
-                  </li>
-                );
-              })}
+              {[
+                { label: 'Home', hash: '#/' },
+                { label: 'About Us', hash: '#/about' },
+                { label: 'Legal Services', hash: '#/services' },
+                { label: 'Updates & Articles', hash: '#/updates' },
+                { label: 'Contact Us', hash: '#/contact' },
+              ].map((item) => (
+                <li key={item.label}>
+                  <button
+                    onClick={() => handleLinkClick(item.hash)}
+                    className="cursor-pointer text-slate-400 hover:text-white hover:underline block text-left"
+                  >
+                    {item.label}
+                  </button>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -148,12 +148,12 @@ export default function Footer({ onScrollToSection }: FooterProps) {
           <span>
             © {new Date().getFullYear()} Lex Claws. All rights reserved.
           </span>
-          <div className="flex gap-4.5 text-[11px] text-slate-500 font-light">
-            <span className="hover:underline cursor-pointer">Privacy Policy</span>
+          <div className="flex flex-wrap gap-4.5 text-[11px] text-slate-500 font-light">
+            <button onClick={() => handleLinkClick('#/privacy')} className="hover:underline cursor-pointer">Privacy Policy</button>
             <span>•</span>
-            <span className="hover:underline cursor-pointer">Terms & Conditions</span>
+            <button onClick={() => handleLinkClick('#/terms')} className="hover:underline cursor-pointer">Terms & Conditions</button>
             <span>•</span>
-            <span className="hover:underline cursor-pointer">Sitemap</span>
+            <button onClick={() => handleLinkClick('#/refund')} className="hover:underline cursor-pointer">Cancellation & Refunds</button>
           </div>
         </div>
 

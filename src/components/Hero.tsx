@@ -4,10 +4,19 @@ import { ChevronRight, ArrowRight, Gavel, Scale, ShieldCheck } from 'lucide-reac
 import { BRAND_INFO } from '../data';
 
 interface HeroProps {
-  onScrollToSection: (sectionId: string) => void;
+  onScrollToSection?: (sectionId: string) => void;
 }
 
 export default function Hero({ onScrollToSection }: HeroProps) {
+  const handleNav = (id: string) => {
+    if (onScrollToSection) {
+      onScrollToSection(id);
+    } else {
+      window.location.hash = `#/${id}`;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
   const stats = [
     { label: 'Cases Consulted', value: '1,500+' },
     { label: 'Client Satisfaction', value: '98%' },
@@ -76,14 +85,14 @@ export default function Hero({ onScrollToSection }: HeroProps) {
               className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4"
             >
               <button
-                onClick={() => onScrollToSection('contact')}
+                onClick={() => handleNav('contact')}
                 className="w-full sm:w-auto cursor-pointer bg-slate-900 hover:bg-[#826639] text-white font-sans font-semibold uppercase tracking-wider text-xs py-4 px-8 rounded shadow-md transition-all duration-300 flex items-center justify-center gap-2 group border border-transparent hover:border-[#b5945b]/20"
               >
                 <span>Book Legal Consultation</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </button>
               <button
-                onClick={() => onScrollToSection('services')}
+                onClick={() => handleNav('services')}
                 className="w-full sm:w-auto cursor-pointer border border-slate-300 hover:border-slate-800 text-slate-800 font-sans font-semibold uppercase tracking-wider text-xs py-4 px-8 rounded transition-all duration-300 bg-transparent flex items-center justify-center gap-1.5"
               >
                 <span>Explore Services</span>
