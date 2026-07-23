@@ -40,9 +40,13 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Car
 };
 
-export default function ServicesSection() {
+interface ServicesSectionProps {
+  showAllByDefault?: boolean;
+}
+
+export default function ServicesSection({ showAllByDefault = false }: ServicesSectionProps) {
   const [selectedCategory, setSelectedCategory] = useState<'all' | 'litigation' | 'corporate' | 'cyber-ip' | 'consultation'>('all');
-  const [isExpanded, setIsExpanded] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(showAllByDefault);
   const [popupState, setPopupState] = useState<{ isOpen: boolean; type: 'call' | 'whatsapp' | null; contextName: string }>({
     isOpen: false,
     type: null,
@@ -62,11 +66,11 @@ export default function ServicesSection() {
     : SERVICES_DATA.filter(service => service.category === selectedCategory);
 
   // Limit initially to 6 services to keep the homepage clutter-free and clean.
-  const displayedServices = isExpanded ? filteredServices : filteredServices.slice(0, 6);
+  const displayedServices = (isExpanded || showAllByDefault) ? filteredServices : filteredServices.slice(0, 6);
 
   const handleCategoryChange = (catId: 'all' | 'litigation' | 'corporate' | 'cyber-ip' | 'consultation') => {
     setSelectedCategory(catId);
-    setIsExpanded(false);
+    setIsExpanded(showAllByDefault);
   };
 
   const openPopup = (type: 'call' | 'whatsapp', serviceTitle: string, e?: React.MouseEvent) => {
@@ -203,7 +207,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Expand / Collapse Button Panel */}
-        {filteredServices.length > 6 && (
+        {!showAllByDefault && filteredServices.length > 6 && (
           <div className="flex justify-center mt-12">
             <button
               onClick={() => setIsExpanded(!isExpanded)}

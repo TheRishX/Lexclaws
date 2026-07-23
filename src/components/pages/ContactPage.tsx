@@ -252,16 +252,16 @@ export default function ContactPage() {
               <Scale className="w-5 h-5 text-[#826639]" />
               Geographic Registry & Office Headquarters
             </h3>
-            <p className="text-xs text-slate-500 font-sans font-light">Delhi, India map reference and transport hub coordination.</p>
+            <p className="text-xs text-slate-500 font-sans font-light">Tis Hazari Court, Delhi, India map reference and transport hub coordination.</p>
           </div>
           <div className="w-full aspect-[21/9] rounded-3xl overflow-hidden border border-slate-150 shadow-md">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d494916.9461470689!2d76.90918711704309!3d28.52668175429662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sDelhi!5e1!3m2!1sen!2sin!4v1753890659140!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.817349942738!2d77.19973217630748!3d28.665171975645617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd8091ecfbf3%3A0x4a47a1ec68b556b6!2sTis%20Hazari%20Court%2C%20Delhi!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
               className="w-full h-full border-0"
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer"
-              title="Lex Claws Delhi coordinates map"
+              title="Lex Claws Tis Hazari Court coordinates map"
             ></iframe>
           </div>
         </div>

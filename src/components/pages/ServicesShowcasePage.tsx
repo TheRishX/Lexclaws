@@ -27,7 +27,7 @@ export default function ServicesShowcasePage() {
       </div>
 
       {/* Categorized Services section */}
-      <ServicesSection />
+      <ServicesSection showAllByDefault={true} />
     </div>
   );
 }

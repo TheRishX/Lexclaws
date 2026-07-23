@@ -185,7 +185,7 @@ export default function Header({ currentRoute: propRoute }: HeaderProps) {
 
           <div className="border-t border-[#b5945b]/10 pt-6 pb-12 space-y-4">
             <div className="text-center text-xs text-slate-500 font-sans tracking-wide">
-              {BRAND_INFO.tagline} • Headquarters New Delhi
+              {BRAND_INFO.tagline} • {BRAND_INFO.location}
             </div>
             <div className="grid grid-cols-2 gap-3">
               <a
