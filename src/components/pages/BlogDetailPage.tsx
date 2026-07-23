@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { BLOGS_DATA, BRAND_INFO } from '../../data';
-import { BlogPost } from '../../types';
 import { ArrowLeft, Calendar, Clock, MessageCircle, Phone, HelpCircle, BookOpen } from 'lucide-react';
 import MarkdownRenderer from '../MarkdownRenderer';
 import ContactPopups from '../ContactPopups';
+import { useWordPressPost } from '../../hooks/useWordPressPosts';
+import { useSeo } from '../../hooks/useSeo';
 
 export default function BlogDetailPage() {
-  const [post, setPost] = useState<BlogPost | null>(null);
+  const [postId, setPostId] = useState('');
   const [popupState, setPopupState] = useState<{ isOpen: boolean; type: 'call' | 'whatsapp' | null; contextName: string }>({
     isOpen: false,
     type: null,
@@ -18,18 +19,54 @@ export default function BlogDetailPage() {
       const hash = window.location.hash; // e.g. "#/updates/account-freeze"
       const segments = hash.split('/');
       const postId = segments[segments.length - 1];
-      const foundPost = BLOGS_DATA.find(p => p.id === postId);
-      if (foundPost) {
-        setPost(foundPost);
-      } else {
-        setPost(null);
-      }
+      setPostId(segments[segments.length - 1]);
     };
 
     handleHashChange();
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
+
+  const { post: wordPressPost, loading, error, configured } = useWordPressPost(postId);
+  const post = configured ? wordPressPost : BLOGS_DATA.find((item) => item.id === postId) ?? null;
+
+  useSeo({
+    title: post ? `${post.title} | Lex Claws` : 'Legal Article | Lex Claws',
+    description: post?.excerpt || 'Legal guidance and updates from Lex Claws.',
+    image: post?.coverImage,
+    structuredData: post ? {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: post.title,
+      description: post.excerpt,
+      image: post.coverImage,
+      datePublished: post.publishedAt || post.date,
+      author: { '@type': 'Organization', name: 'Lex Claws' },
+      publisher: { '@type': 'Organization', name: 'Lex Claws' },
+      mainEntityOfPage: `${window.location.origin}/#/updates/${post.id}`,
+    } : undefined,
+  });
+
+  if (loading) {
+    return (
+      <div className="py-24 sm:py-28 bg-[#FCFAF6] min-h-screen flex items-center justify-center text-center px-4">
+        <p className="text-sm text-slate-500 font-sans font-light">Loading article…</p>
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="py-24 sm:py-28 bg-[#FCFAF6] min-h-screen flex flex-col items-center justify-center text-center px-4">
+        <HelpCircle className="w-14 h-14 text-[#826639] mb-4" />
+        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Article Unavailable</h2>
+        <p className="text-xs sm:text-sm text-slate-500 font-sans max-w-sm mt-1 mb-6 font-light">{error}</p>
+        <button onClick={() => { window.location.hash = '#/updates'; }} className="cursor-pointer bg-slate-900 hover:bg-[#826639] text-white text-xs font-bold uppercase tracking-wider py-3 px-5 rounded-lg transition-colors">
+          View All Updates
+        </button>
+      </div>
+    );
+  }
 
   if (!post) {
     return (
@@ -102,6 +139,15 @@ export default function BlogDetailPage() {
               </span>
             </div>
           </div>
+
+          {post.coverImage && (
+            <img
+              src={post.coverImage}
+              alt={post.coverImageAlt || post.title}
+              className="w-full max-h-[540px] object-cover rounded-2xl border border-slate-100"
+              decoding="async"
+            />
+          )}
 
           {/* Render Markdown Content */}
           <div className="prose prose-slate max-w-none text-slate-700 font-serif leading-relaxed">

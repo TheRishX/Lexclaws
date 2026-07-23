@@ -29,8 +29,11 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   date: string;
+  publishedAt?: string;
   readTime: string;
   content: string;
+  coverImage?: string;
+  coverImageAlt?: string;
 }
 
 export interface FAQItem {
